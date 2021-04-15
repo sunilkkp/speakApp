@@ -12,6 +12,8 @@ target 'speak' do
     :hermes_enabled => false
   )
 
+  pod 'RNVectorIcons', :path => '../node_modules/react-native-vector-icons'
+
   target 'speakTests' do
     inherit! :complete
     # Pods for testing

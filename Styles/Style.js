@@ -1,0 +1,41 @@
+import { StyleSheet } from 'react-native';
+
+export const stylesMain = StyleSheet.create({
+    container: {
+        flex: 1,
+        backgroundColor: "#fff",
+        justifyContent: 'center',
+        alignItems: "center",
+    },
+    mainContent: {
+        flex: 1,
+        alignItems: 'center',
+        justifyContent: 'space-around'
+    },
+    titleStyle: {
+        padding: 10,
+        textAlign: 'center',
+        fontSize: 18,
+        fontWeight: 'bold',
+    },
+    paragraphStyle: {
+        padding: 20,
+        textAlign: 'center',
+        fontSize: 16,
+    },
+    buttonCircle: {
+        width: 40,
+        height: 40,
+        backgroundColor: 'rgba(0, 0, 0, .2)',
+        borderRadius: 20,
+        justifyContent: "flex-start",
+        alignItems: "flex-start",
+        flexDirection: "row",
+    },
+    title: {
+        fontSize: 22,
+        color: 'white',
+        backgroundColor: 'transparent',
+        marginBottom: 16,
+      },
+})

@@ -1,0 +1,9 @@
+com/speak/MainApplication.java
+ com.speak.MainApplication
+ com.speak.MainApplication$1
+com/speak/MainActivity.java
+ com.speak.MainActivity
+com/facebook/react/PackageList.java
+ com.facebook.react.PackageList
+com/speak/BuildConfig.java
+ com.speak.BuildConfig
