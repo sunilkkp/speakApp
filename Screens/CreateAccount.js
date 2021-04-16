@@ -6,20 +6,20 @@ import MatIcon from 'react-native-vector-icons/MaterialIcons';
 
 const CreateAccount = ({ navigation }) => {
 
-    const goNextButton = () =>[
+    const goNextButton = () => {
         navigation.navigate('CreateAccountWithEmail')
-    ]
+    }
     return (
         <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85" }]} >
-            <View style={{marginBottom:70}}>
-                <Image source={require('../assets/logo.png')}  />
+            <View style={{ marginBottom: 70 }}>
+                <Image source={require('../assets/logo.png')} />
             </View>
-            <View style={{marginBottom:25}}>
+            <View style={{ marginBottom: 25 }}>
                 <Text style={stylesMain.accountTitle}> Create your account </Text>
-                <View style={{ justifyContent: "center", flexDirection: "row", marginTop:5 }}>
-                    <Text style={[stylesMain.bottomText, {fontFamily:'Montserrat-Thin'}]}>Already have an account?</Text>
+                <View style={{ justifyContent: "center", flexDirection: "row", marginTop: 5 }}>
+                    <Text style={[stylesMain.bottomText, { fontFamily: 'Montserrat-Thin' }]}>Already have an account?</Text>
                     <TouchableOpacity onPress={() => alert('Please Login')}>
-                        <Text style={[stylesMain.bottomText, {fontFamily:'Montserrat-Medium'}]}> Log in</Text>
+                        <Text style={[stylesMain.bottomText, { fontFamily: 'Montserrat-Medium' }]}> Log in</Text>
                     </TouchableOpacity>
                 </View>
             </View>
@@ -29,21 +29,21 @@ const CreateAccount = ({ navigation }) => {
                 </TouchableOpacity>
             </View>
             <View style={stylesMain.yellowButtton2}>
-                <Icon name="apple1" style={{marginRight:5}} size={18} color="#F6F6F6" />
+                <Icon name="apple1" style={{ marginRight: 5 }} size={18} color="#F6F6F6" />
                 <TouchableOpacity>
-                    <Text style={[stylesMain.buttonText, {color:"#F6F6F6"}]}>Continue with Apple</Text>
+                    <Text style={[stylesMain.buttonText, { color: "#F6F6F6" }]}>Continue with Apple</Text>
                 </TouchableOpacity>
             </View>
             <View style={stylesMain.yellowButtton2}>
-                <Image style={{marginRight:5, marginTop:2}} source={require('../assets/google.png')} />
+                <Image style={{ marginRight: 5, marginTop: 2 }} source={require('../assets/google.png')} />
                 <TouchableOpacity>
-                    <Text style={[stylesMain.buttonText, {color:"#F6F6F6"}]}>Continue with Google</Text>
+                    <Text style={[stylesMain.buttonText, { color: "#F6F6F6" }]}>Continue with Google</Text>
                 </TouchableOpacity>
             </View>
-            <View style={[stylesMain.yellowButtton2, {marginBottom:30}]}>
-                <MatIcon name="facebook" style={{marginRight:5}} size={18} color="#F6F6F6" />
+            <View style={[stylesMain.yellowButtton2, { marginBottom: 30 }]}>
+                <MatIcon name="facebook" style={{ marginRight: 5 }} size={18} color="#F6F6F6" />
                 <TouchableOpacity>
-                    <Text style={[stylesMain.buttonText, {color:"#F6F6F6"}]}>Continue with Facebook</Text>
+                    <Text style={[stylesMain.buttonText, { color: "#F6F6F6" }]}>Continue with Facebook</Text>
                 </TouchableOpacity>
             </View>
         </SafeAreaView >

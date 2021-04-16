@@ -32,28 +32,28 @@ export const stylesMain = StyleSheet.create({
         alignItems: "flex-start",
         flexDirection: "row",
     },
-    yellowButtton:{
-        backgroundColor:"#DBEF1C",
-        padding:13, 
-        marginTop:30, 
-        width:"75%", 
-        borderRadius:25
+    yellowButtton: {
+        backgroundColor: "#DBEF1C",
+        padding: 13,
+        marginTop: 30,
+        width: "75%",
+        borderRadius: 25
     },
-    yellowButtton2:{
-        flexDirection:"row",
-        justifyContent:"center",
-        borderWidth:1,
-        borderColor:"#F6F6F6",
-        padding:10, 
-        marginTop:30, 
-        width:"75%", 
-        borderRadius:25
+    yellowButtton2: {
+        flexDirection: "row",
+        justifyContent: "center",
+        borderWidth: 1,
+        borderColor: "#F6F6F6",
+        padding: 10,
+        marginTop: 30,
+        width: "75%",
+        borderRadius: 25
     },
-    buttonText:{
-        alignSelf:"center", 
-        fontFamily:"Montserrat-Bold", 
-        color:"#464A85", 
-        fontSize:14
+    buttonText: {
+        alignSelf: "center",
+        fontFamily: "Montserrat-Bold",
+        color: "#464A85",
+        fontSize: 14
     },
     title: {
         fontSize: 12,
@@ -62,13 +62,78 @@ export const stylesMain = StyleSheet.create({
         marginTop: 7,
         fontFamily: 'Montserrat-Regular',
     },
-    accountTitle: { 
-        color:"#fff", 
-        fontFamily:'Montserrat-Bold',
-        fontSize:24
+    accountTitle: {
+        color: "#fff",
+        fontFamily: 'Montserrat-Bold',
+        fontSize: 24
     },
     bottomText: {
-        color:"#fff", 
-        fontSize:12
+        color: "#fff",
+        fontSize: 12
+    },
+    Card: {
+        backgroundColor: "#fff",
+        width: "85%",
+        padding: 15,
+        paddingBottom: 30,
+        borderRadius: 7,
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.34,
+        shadowRadius: 6.27,
+        elevation: 10,
+    },
+    acountTitle:{ 
+        fontFamily: 'Montserrat-Thin', 
+        color: "#464A85", 
+        fontSize: 12 
+    },
+    emailInput:{
+        fontFamily:"Montserrat-Bold", 
+        color:"#C5C5C5", 
+        paddingLeft:10,
+        paddingBottom:5, 
+        fontSize:14
+    },
+    inputBorder: {
+        borderBottomWidth:2, 
+        borderBottomColor:"#C5C5C5",
+        marginTop:20
+    },
+    pickerStyle: { 
+        borderBottomWidth: 2, 
+        width: 80, 
+        height:40, 
+        marginLeft: 5,
+        borderBottomColor:"#464A85" 
+    },
+    pickerText: { 
+        fontSize: 14, 
+        color: "#464A85", 
+        fontFamily:"Montserrat-Medium" 
+    },
+    bottonBUtton:{
+        backgroundColor:"#DBEF1C", 
+        position:"absolute",
+        width: "70%",
+        padding:13,
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.34,
+        shadowRadius: 6.27,
+        elevation: 10,
+        bottom:31,
+        borderRadius:25
+    },
+    bottmButn: {
+        color:"#464A85", 
+        fontFamily:"Montserrat-Bold", 
+        textAlign:"center"
     }
 })

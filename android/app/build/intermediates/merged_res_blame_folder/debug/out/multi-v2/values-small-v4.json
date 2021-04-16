@@ -1,10 +1,10 @@
 {
     "logs": [
         {
-            "outputFile": "E:\\RcubinityProjects\\React-Native\\work\\speakApp\\android\\app\\build\\intermediates\\incremental\\mergeDebugResources\\merged.dir\\values-small-v4\\values-small-v4.xml",
+            "outputFile": "/var/www/html/speakApp/android/app/build/intermediates/incremental/mergeDebugResources/merged.dir/values-small-v4/values-small-v4.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\acer\\.gradle\\caches\\transforms-2\\files-2.1\\747f53e70e3372703b3570ac3dfbfb03\\material-1.1.0\\res\\values-small-v4\\values-small-v4.xml",
+                    "source": "/home/recubnity/.gradle/caches/transforms-2/files-2.1/747f53e70e3372703b3570ac3dfbfb03/material-1.1.0/res/values-small-v4/values-small-v4.xml",
                     "from": {
                         "startLines": "2,3,4,5",
                         "startColumns": "4,4,4,4",
