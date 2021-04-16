@@ -39,6 +39,22 @@ export const stylesMain = StyleSheet.create({
         width:"75%", 
         borderRadius:25
     },
+    yellowButtton2:{
+        flexDirection:"row",
+        justifyContent:"center",
+        borderWidth:1,
+        borderColor:"#F6F6F6",
+        padding:10, 
+        marginTop:30, 
+        width:"75%", 
+        borderRadius:25
+    },
+    buttonText:{
+        alignSelf:"center", 
+        fontFamily:"Montserrat-Bold", 
+        color:"#464A85", 
+        fontSize:14
+    },
     title: {
         fontSize: 22,
         color: 'white',
