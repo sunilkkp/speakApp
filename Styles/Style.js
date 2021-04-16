@@ -75,6 +75,7 @@ export const stylesMain = StyleSheet.create({
         backgroundColor: "#fff",
         width: "85%",
         padding: 15,
+        marginBottom:20,
         paddingBottom: 30,
         borderRadius: 7,
         shadowColor: "#000",
@@ -128,7 +129,7 @@ export const stylesMain = StyleSheet.create({
         shadowOpacity: 0.34,
         shadowRadius: 6.27,
         elevation: 10,
-        bottom:31,
+        bottom:0,
         borderRadius:25
     },
     bottmButn: {

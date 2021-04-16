@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { SafeAreaView, View, Text, Image, TouchableOpacity, TextInput } from 'react-native';
+import { SafeAreaView, View, Text, Image, TouchableOpacity, TextInput, ScrollView } from 'react-native';
 import { Picker } from '@react-native-picker/picker';
 import { stylesMain } from '../Styles/Style';
 
@@ -13,7 +13,8 @@ const CreateAccountWithEmail = () => {
     const [lastName, setLastname] = useState('')
 
     return (
-        <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85" }]} >
+        <ScrollView style={{ backgroundColor: "#464A85" }}>
+        <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85", marginTop:40 }]} >
             <View style={{ marginBottom: 40, flexDirection: "row" }}>
                 <View style={{ alignSelf: "flex-start", justifyContent: "flex-start", alignItems: "flex-start", width: "25%" }}>
                     <TouchableOpacity onPress={() => alert('Comming Soon')}>
@@ -67,6 +68,7 @@ const CreateAccountWithEmail = () => {
                     </TouchableOpacity>
                 </View>
         </SafeAreaView>
+        </ScrollView>
     )
 }
 export default CreateAccountWithEmail
