@@ -32,6 +32,13 @@ export const stylesMain = StyleSheet.create({
         alignItems: "flex-start",
         flexDirection: "row",
     },
+    yellowButtton:{
+        backgroundColor:"#DBEF1C",
+        padding:13, 
+        marginTop:30, 
+        width:"75%", 
+        borderRadius:25
+    },
     title: {
         fontSize: 22,
         color: 'white',

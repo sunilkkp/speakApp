@@ -3,7 +3,7 @@ export default [
       id: '1',
       text: 'Best Recharge offers',
       title: 'Mobile Recharge',
-      backgroundImage: require('../assets/aslide.jpg'),
+      backgroundImage: require('../assets/aslide.png'),
       backgroundColor: 'transparent',
     },
     {
