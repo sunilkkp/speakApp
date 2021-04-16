@@ -37,5 +37,14 @@ export const stylesMain = StyleSheet.create({
         color: 'white',
         backgroundColor: 'transparent',
         marginBottom: 16,
-      },
+    },
+    accountTitle: { 
+        color:"#fff", 
+        fontFamily:'Montserrat-Bold',
+        fontSize:24
+    },
+    bottomText: {
+        color:"#fff", 
+        fontSize:12
+    }
 })
