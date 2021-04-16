@@ -4,7 +4,7 @@ import { Picker } from '@react-native-picker/picker';
 import { stylesMain } from '../Styles/Style';
 
 
-const CreateAccountWithEmail = () => {
+const CreateAccountWithEmail = ({ navigation }) => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('')
     const [confirmPassword, setConfirmPassword] = useState('')
@@ -17,7 +17,7 @@ const CreateAccountWithEmail = () => {
         <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85", marginTop:40 }]} >
             <View style={{ marginBottom: 40, flexDirection: "row" }}>
                 <View style={{ alignSelf: "flex-start", justifyContent: "flex-start", alignItems: "flex-start", width: "25%" }}>
-                    <TouchableOpacity onPress={() => alert('Comming Soon')}>
+                    <TouchableOpacity onPress={() => navigation.goBack()}>
                         <Image source={require('../assets/right.png')} />
                     </TouchableOpacity>
                 </View>
