@@ -87,10 +87,33 @@ export const stylesMain = StyleSheet.create({
         shadowRadius: 6.27,
         elevation: 10,
     },
+    backImage: {
+        flex:1, 
+        justifyContent:"center", 
+        alignItems:"center",
+        backgroundColor: 'transparent'
+    },
+    checkBox: {
+        flexDirection:"row", 
+        justifyContent:"center", 
+        marginTop:30
+    },
+    boxTitle:{
+        fontFamily:"Montserrat-Light", 
+        color:"#9395B6", 
+        fontSize:14,
+        marginTop:7
+    },
     acountTitle:{ 
         fontFamily: 'Montserrat-Thin', 
         color: "#464A85", 
         fontSize: 12 
+    },
+    meetText: {
+        color:"#F6F6F6", 
+        fontFamily:"Montserrat-Bold", 
+        fontSize:48, 
+        textAlign:"center"
     },
     emailInput:{
         fontFamily:"Montserrat-Bold", 
@@ -132,9 +155,30 @@ export const stylesMain = StyleSheet.create({
         bottom:0,
         borderRadius:25
     },
+    bottonLogin:{
+        backgroundColor:"#DBEF1C",
+        padding:15,
+        borderRadius:25,
+        marginTop:40
+    },
     bottmButn: {
         color:"#464A85", 
         fontFamily:"Montserrat-Bold", 
         textAlign:"center"
+    },
+    bookText: {
+        fontFamily:"Montserrat-Regular", 
+        fontSize:12, 
+        textAlign:"center", 
+        color:"#F6F6F6"
+    },
+    meetButton:{
+        borderWidth:2,
+        width:"75%",
+        borderRadius:25,
+        borderColor:"#F6F6F6",
+        padding:14,
+        marginTop:60
     }
+    
 })
