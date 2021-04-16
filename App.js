@@ -24,10 +24,10 @@ const App = () => {
   const _renderSkipButton = () => {
     return (
       <TouchableOpacity onPress={onSkip}>
-        <View style={stylesMain.buttonCircle}>
-          <Text style={{ color: "#fff" }}>Skip</Text>
+        {/* <View style={[stylesMain.buttonCircle, {backgroundColor:"red"}]}>
+          <Text style={{ color: "#fff"}}>Skip</Text>
           <Icon style={{ marginTop: 2 }} name="right" color="rgba(255, 255, 255, .9)" size={18} />
-        </View>
+        </View> */}
       </TouchableOpacity>
 
     );
@@ -51,7 +51,7 @@ const App = () => {
           activeDotStyle={{ backgroundColor: "#218757" }}
           showSkipButton={false}
           showNextButton={false}
-          renderSkipButton={_renderSkipButton}
+          // renderSkipButton={_renderSkipButton}
         />
       )}
     </>

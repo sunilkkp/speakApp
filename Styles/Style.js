@@ -9,8 +9,8 @@ export const stylesMain = StyleSheet.create({
     },
     mainContent: {
         flex: 1,
-        alignItems: 'center',
-        justifyContent: 'space-around'
+        // alignItems: 'center',
+        // justifyContent: 'space-around'
     },
     titleStyle: {
         padding: 10,
@@ -40,10 +40,11 @@ export const stylesMain = StyleSheet.create({
         borderRadius:25
     },
     title: {
-        fontSize: 22,
+        fontSize: 12,
         color: 'white',
         backgroundColor: 'transparent',
-        marginBottom: 16,
+        marginTop: 7,
+        fontFamily: 'Montserrat-Regular',
     },
     accountTitle: { 
         color:"#fff", 
