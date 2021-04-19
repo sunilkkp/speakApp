@@ -179,6 +179,75 @@ export const stylesMain = StyleSheet.create({
         borderColor:"#F6F6F6",
         padding:14,
         marginTop:60
+    },
+    // 
+    // 19/04 edit css
+    // 
+    mainContnet1:{
+        paddingRight:30, 
+        paddingLeft:30, 
+        flex:1
+    },
+    heading1:{
+        color:'#464A85', 
+        paddingTop:40, 
+        fontSize:36, 
+        fontFamily:'Montserrat-Bold'
+    },
+    touchCard1:{
+        borderWidth: 4,
+        borderRadius:36 ,
+        borderColor: "#464A85", 
+        padding:20,
+        backgroundColor: '#464A85', 
+        flexDirection:'column', 
+        justifyContent:'space-between',
+        width: 166,
+    },
+    subHeading1:{
+        fontFamily:'Montserrat-Bold', 
+        fontSize:18, 
+        color:'#F6F6F6', 
+    },
+    cardDemo:{
+        borderWidth: 2,
+        borderRadius:36 ,
+        borderColor: "#464A85", 
+        flexDirection:'column', 
+        justifyContent:'space-between',
+        // backgroundColor:'transparent',
+        borderColor:"#000000",
+       shadowColor: "#fff",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.36,
+        shadowRadius: 6.68,
+
+        elevation: 11,
+    },
+    cardDemopart1:{
+        flexDirection:'row',
+        backgroundColor:'#010101',
+        justifyContent:'space-around',
+        borderTopLeftRadius:36 ,
+        borderTopRightRadius:36
+    },
+    creditValue:{
+        fontFamily:'Montserrat-Medium', 
+        fontSize:14,
+        color:'#F6F6F6', 
+        paddingTop:50
+    },
+    paragraph1:{
+        fontFamily:'Montserrat-Regular', 
+        fontSize:12,
+        color:'#464A85', 
+    },
+    scrollView1:{
+        // marginHorizontal: 20,
+       
     }
     
 })
