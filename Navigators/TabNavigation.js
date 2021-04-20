@@ -5,7 +5,9 @@ import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 
 import MeetStudio from '../Components/MeetStudio';
 import ShopPage from '../Components/ShopPage';
-
+import Book from '../Components/Book';
+import Profile from '../Components/Profile';
+import Setting from '../Components/Setting';
 
 import MaterialCommunityIcons from 'react-native-vector-icons/MaterialCommunityIcons';
 import AntDesign from 'react-native-vector-icons/AntDesign';
@@ -28,21 +30,21 @@ export default function TabNavigation() {
           ),
         }} />
 
-        <Tab.Screen name="Settings" component={MeetStudio} options={{ 
+        <Tab.Screen name="Book" component={Book} options={{ 
           tabBarLabel: 'Notes',
           tabBarIcon: ({ color, size }) => (
             <MaterialCommunityIcons name="notebook-outline" color={color} size={size} />
           ),
         }} />
 
-        <Tab.Screen name="CreateAccountWithEmail" component={ShopPage} options={{ 
+        <Tab.Screen name="Profile" component={Profile} options={{ 
           tabBarLabel: 'Users',
           tabBarIcon: ({ color, size }) => (
             <FontAwesome name="user" color={color} size={size} />
           ),
         }} />
 
-        <Tab.Screen name="menu" component={ShopPage} options={{ 
+        <Tab.Screen name="Setting" component={Setting} options={{ 
           tabBarLabel: 'menu',
           tabBarIcon: ({ color, size }) => (
             <Entypo name="dots-three-horizontal" color={color} size={size} />

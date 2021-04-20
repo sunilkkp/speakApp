@@ -1,4 +1,6 @@
+import { transform } from '@babel/core';
 import { StyleSheet } from 'react-native';
+import { red100 } from 'react-native-paper/lib/typescript/styles/colors';
 
 export const stylesMain = StyleSheet.create({
     container: {
@@ -209,6 +211,35 @@ export const stylesMain = StyleSheet.create({
         fontSize:18, 
         color:'#F6F6F6', 
     },
+    subHeading2:{
+        color:'#464A85', 
+        fontSize:18, 
+        fontFamily:"Montserrat-Medium",
+    },
+    subHeading3:{
+        fontFamily:"Montserrat-Bold", 
+        fontSize:18, 
+        color:'#464A85'
+    },
+    singlelineBorder:{
+        borderBottomColor:'#ECECEC', 
+        borderBottomWidth:2, 
+        marginTop:13, 
+        marginBottom:18
+    },
+    imgBoxStyle:{
+        backgroundColor:'#464A85', 
+        borderRadius:12,
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 1,
+        },
+        shadowOpacity: 0.20,
+        shadowRadius: 1.41,
+
+        elevation: 2,
+    },
     cardDemo:{
         borderWidth: 2,
         borderRadius:36 ,
@@ -245,9 +276,94 @@ export const stylesMain = StyleSheet.create({
         fontSize:12,
         color:'#464A85', 
     },
-    scrollView1:{
-        // marginHorizontal: 20,
-       
+    arrowBtn:{
+        marginTop:60,
+        borderWidth: 2, 
+        height:50,
+        borderRadius:36,
+        borderColor:'#9EA0BD',
+        justifyContent:'center',
+        alignItems:'center',
+        color: 'green',
+        position: "relative",
+    },
+    container__arrow:{
+        height: 16,
+        width: 16,
+        backgroundColor: '#F6F6F6',
+        position: 'absolute',
+    },
+    container__arrow_tr: {
+        top: -9,
+        borderLeftWidth: 2,
+        borderLeftColor:'#9EA0BD',
+        borderTopWidth:2,
+        borderTopColor: '#9EA0BD',
+        transform:[{translateX:-50}, {rotate:'45deg'}]
+    },
+    arrowBtnTxt:{
+        alignSelf: "center",
+        fontFamily: "Montserrat-Bold",
+        color: "#9EA0BD",
+        fontSize: 14
+    },
+    settingboxStyle:{
+        height:66,
+        borderRadius:12, 
+        backgroundColor:'#EAEAEA', 
+        flexDirection:'row',
+        justifyContent:'space-between', 
+        paddingLeft:25,
+        paddingRight:25
+    },
+    profileHeading:{
+        fontFamily: "Montserrat-Bold",
+        fontSize:24,
+        color:'#464A85'
+    },
+    upcomingBox:{
+        backgroundColor:'#fff',
+        borderRadius:12, 
+        padding:20, 
+        marginRight:20,
+        shadowColor: "#F6F6F6",
+        shadowOffset: {
+            width: 0,
+            height: 4,
+        },
+        shadowOpacity: 0.32,
+        shadowRadius: 5.46,
+        
+        elevation: 9,
+    },
+    upcomingText:{
+        fontFamily:"Montserrat-Medium",
+        fontSize:13,
+        color:'#7D80A9'
+    },
+    overlayStyle: {
+        width: '90%',
+        paddingHorizontal: 15,
+        paddingVertical: 20
+    },
+    creditValue1Space:{
+        paddingTop:10, paddingBottom:10
+    },
+    creditValue1:{
+        fontFamily:'Montserrat-Medium', 
+        fontSize:14,
+        color:'#C1C2D4', 
+    },
+    creditbtn1:{
+        fontFamily:'Montserrat-Bold', 
+        fontSize:14,
+        color:'#F6F6F6', 
+    },
+    popschedule:{
+        borderColor:'#fff',
+        paddingHorizontal:15,
+        borderRadius:36, 
+        borderWidth:2,
+         padding:7
     }
-    
 })
