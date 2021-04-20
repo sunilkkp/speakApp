@@ -8,7 +8,7 @@ const RenderItem = ({ item }) => {
     return (
       <ImageBackground style={[ stylesMain.mainContent,{ width: '100%', height: ScreenHeight }, ]} source={item.backgroundImage}>
         <View >
-        <TouchableOpacity style={{flexDirection:'row', justifyContent: "flex-end", padding:15}} onPress={()=>alert('bcsjk')}>
+        <TouchableOpacity style={{flexDirection:'row', justifyContent: "flex-end", padding:15}} onPress={()=>alert('Working on!')}>
           <Text style={stylesMain.title}>{item.title}</Text>
           <Icon style={{ marginTop: 3,  fontFamily: 'Montserrat-Regular', }} name="right" color="rgba(255, 255, 255, .9)" size={25} />
           </TouchableOpacity>

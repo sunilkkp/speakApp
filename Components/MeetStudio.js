@@ -2,7 +2,7 @@ import React from 'react';
 import { SafeAreaView, View, Text, Image, TouchableOpacity, ImageBackground, Dimensions } from 'react-native';
 import { stylesMain } from '../Styles/Style';
 
-const MeetStudio = () => {
+const MeetStudio = ({ navigation }) => {
     const windowWidth = Dimensions.get('window').width;
     return (
         <SafeAreaView style={[stylesMain.container]} >
@@ -15,7 +15,7 @@ const MeetStudio = () => {
                     </Text>
                 </View>
                 <View style={stylesMain.meetButton}>
-                    <TouchableOpacity onPress={() => alert('Cooming soon')}>
+                    <TouchableOpacity onPress={() => navigation.navigate('Details')}>
                         <Text style={[stylesMain.bottmButn, { color: "#F6F6F6" }]}>Book 30min Studio Tour</Text>
                     </TouchableOpacity>
                 </View>

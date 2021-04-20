@@ -179,6 +179,131 @@ export const stylesMain = StyleSheet.create({
         borderColor:"#F6F6F6",
         padding:14,
         marginTop:60
+    },
+    headerText: {
+        color:"#464A85", 
+        fontFamily:"Montserrat-Medium", 
+        fontSize:18,
+        textAlign:"left"
+    },
+    detailsMain: { 
+        padding: 20, 
+        flexDirection: "row", 
+        alignItems:"center", 
+        justifyContent: "space-between" 
+    },
+    detailCard: {
+        backgroundColor:"#464A85", 
+        padding:35,
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.34,
+        shadowRadius: 6.27,
+        elevation: 10,
+        bottom:0,
+        borderRadius:15,
+        paddingTop:60,
+        paddingBottom:60,
+        marginTop:20
+    },
+    cardBorder: {
+        borderBottomWidth:1, 
+        width:"80%", 
+        borderColor:"#E6E6E6",
+        position:"absolute",
+        top:0,
+        bottom:150
+    },
+    cardTextBottom: {
+        fontFamily:"Montserrat-Medium", 
+        fontSize:14, 
+        color:"#464A85"
+    },
+    cardTextBaisic:{
+        fontFamily:"Montserrat-Bold", 
+        fontSize:20, 
+        color:"#464A85"
+    }, 
+    featureBoxStyle: {
+        alignSelf: "flex-start", 
+        fontFamily:"Montserrat-Regular", 
+        fontSize:14, 
+        color:"#464A85"
+    },
+    actionStyle: {
+        fontFamily:"Montserrat-Bold", 
+        fontSize:20, 
+        marginLeft:10
+    },
+    actionTitle:{
+        color:"#ACACAC", 
+        fontFamily:"Montserrat-Medium"
+    },
+    actionTextMain:{
+        color:"#7B7EA7", 
+        fontFamily:"Montserrat-Bold", 
+        fontSize:17
+    },
+    dropPiker: {
+        borderWidth:1, 
+        margin:20, 
+        marginTop:0,
+        borderColor:"#B6B6B6",
+        borderRadius:10,
+        padding:10
+    },
+    totalText: {
+        fontFamily:"Montserrat-Medium", 
+        color:"#b6b6b6", 
+        fontSize:12
+    },
+    amuntText: {
+        fontFamily:"Montserrat-Bold", 
+        color:"#7B7EA7", 
+        fontSize:18
+    },
+    checkButton:{
+        margin:40,
+        marginTop:50,
+        borderWidth:2,
+        borderColor:"#2F095E",
+        padding:13,
+        borderRadius:25
+    },
+    finisedText: {
+        fontFamily:"Montserrat-Medium", 
+        fontSize:12, 
+        textAlign:"center", 
+        color:"#b0b1c9"
+    },
+    calendarButton: {
+        backgroundColor:"#464A85", 
+        padding:5, 
+        paddingHorizontal:10, 
+        borderRadius:20
+    },
+    calendarButton1: {
+        backgroundColor:"#fff", 
+        padding:5, 
+        borderWidth:1.5,
+        borderColor:"#8C8FB2",
+        paddingHorizontal:10, 
+        borderRadius:20
+    },
+    overlayStyle: { 
+        padding: 20, 
+        marginTop: 10, 
+        paddingTop: 0, 
+        flexDirection:"row", 
+        justifyContent:"space-between" 
+    },
+    TourText: {
+        color:"#B4B5CB", 
+        fontFamily:"Montserrat-Regular", 
+        fontSize:12,
+        width:205
     }
-    
 })
