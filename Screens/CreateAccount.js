@@ -18,7 +18,7 @@ const CreateAccount = ({ navigation }) => {
                 <Text style={stylesMain.accountTitle}> Create your account </Text>
                 <View style={{ justifyContent: "center", flexDirection: "row", marginTop: 5 }}>
                     <Text style={[stylesMain.bottomText, { fontFamily: 'Montserrat-Thin' }]}>Already have an account?</Text>
-                    <TouchableOpacity onPress={() => navigation.navigate('DetailsBooking')}>
+                    <TouchableOpacity onPress={() => navigation.navigate('Login')}>
                         <Text style={[stylesMain.bottomText, { fontFamily: 'Montserrat-Medium' }]}> Log in</Text>
                     </TouchableOpacity>
                 </View>

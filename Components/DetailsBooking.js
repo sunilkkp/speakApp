@@ -67,7 +67,7 @@ const DetailsBooking = ({ navigation }) => {
                 <Text style={stylesMain.actionTitle}>Duration</Text>
                 <Text style={stylesMain.actionTextMain}>1 Hours Studio Time</Text>
             </View>
-            <View style={stylesMain.overlayStyle}>
+            <View style={stylesMain.overlayStyle1}>
                 <View>
                     <Text style={stylesMain.actionTitle}>Day</Text>
                     <Text style={stylesMain.actionTextMain}>April 15th, 2021</Text>
@@ -83,7 +83,7 @@ const DetailsBooking = ({ navigation }) => {
             </View>
             <View style={{ marginBottom: 20 }}>
                 <View style={stylesMain.checkButton}>
-                    <TouchableOpacity onPress={() => navigation.navigate('StudioTour')}>
+                    <TouchableOpacity onPress={() => alert('Added Done')}>
                         <Text style={stylesMain.bottmButn}> Book</Text>
                     </TouchableOpacity>
                 </View>

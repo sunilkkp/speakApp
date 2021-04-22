@@ -15,16 +15,16 @@ const MeetStudio = ({ navigation }) => {
                     </Text>
                 </View>
                 <View style={stylesMain.meetButton}>
-                    <TouchableOpacity onPress={() => navigation.navigate('Details')}>
+                    <TouchableOpacity onPress={() => navigation.navigate('StudioTour')}>
                         <Text style={[stylesMain.bottmButn, { color: "#F6F6F6" }]}>Book 30min Studio Tour</Text>
                     </TouchableOpacity>
                 </View>
                 <View style={{ marginTop: 15 }}>
                     <Text style={[stylesMain.bottmButn, { color: "#F6F6F6", fontSize: 14 }]}>Maybe later</Text>
                 </View>
-                <View style={{marginTop:100}}>
+                {/* <View style={{marginTop:100}}>
                     <Image source={require('../assets/logo.png')} />
-                </View>
+                </View> */}
             </ImageBackground>
         </SafeAreaView>
     )

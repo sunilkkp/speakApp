@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { SafeAreaView, View, Text, Image, TouchableOpacity, TextInput, ScrollView, Dimensions } from 'react-native';
 import { stylesMain } from '../Styles/Style';
 
-const Book = () => {
+const Book = ({ navigation }) => {
        const windowWidth = Dimensions.get('window').width;
     return(
         <SafeAreaView style={[stylesMain.mainContent,{ backgroundColor:'#fff'}]} >
@@ -26,14 +26,14 @@ const Book = () => {
                                 </View>
                            {/*  */}
                             <View style={{paddingTop:50,marginHorizontal: 30 ,justifyContent:'space-between', flexDirection:'row'}}>
-                                <TouchableOpacity style={[stylesMain.imgBoxStyle,{width:windowWidth/2.8, backgroundColor:'#DBEF1C' }]}>
+                                <TouchableOpacity onPress={() => navigation.navigate('DetailsBooking')} style={[stylesMain.imgBoxStyle,{width:windowWidth/2.8, backgroundColor:'#DBEF1C' }]}>
                                     <View style={{padding:25,alignItems:'center'}}>
                                     <Image source={require('../assets/bookmike.png')} />
                                     <Text style={[stylesMain.buttonText,{marginTop:20}]}>2 Hour</Text>
                                     <Text style={[stylesMain.buttonText]}>Studio Time</Text>
                                     </View>
                                 </TouchableOpacity>
-                                <TouchableOpacity style={[stylesMain.imgBoxStyle,{width:windowWidth/2.8, backgroundColor:'#DBEF1C' }]}>
+                                <TouchableOpacity style={[stylesMain.imgBoxStyle,{width:windowWidth/2.9, backgroundColor:'#DBEF1C' }]}>
                                     <View style={{padding:25,alignItems:'center'}}>
                                     <Image source={require('../assets/bookmike.png')} />
                                     <Text style={[stylesMain.buttonText,{marginTop:20}]}>2 Hour</Text>

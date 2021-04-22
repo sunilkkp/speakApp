@@ -17,7 +17,7 @@ const Finised = ({ navigation }) => {
             </View>
             <View style={{ marginBottom: 10, width:"100%" }}>
                 <View style={[stylesMain.checkButton, {borderColor: "#b0b1c9", marginTop:40}]}>
-                    <TouchableOpacity onPress={() => navigation.navigate('DetailsBooking')}>
+                    <TouchableOpacity onPress={() => navigation.navigate('TabNavigation')}>
                         <Text style={[stylesMain.bottmButn, {color:"#b0b1c9"}]}> Book Studio Times</Text>
                     </TouchableOpacity>
                 </View>
