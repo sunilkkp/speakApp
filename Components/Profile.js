@@ -31,30 +31,30 @@ const Profile = () => {
                         </View>
                     </View>
                 </ImageBackground>
-                <View style={[{ paddingHorizontal: 25, marginTop: 20 }]}>
+                <View style={[{marginTop: 20 }]}>
                     <Text style={[stylesMain.profileHeading]}>Welcome, Brandon</Text>
                     <View style={[stylesMain.singlelineBorder]}></View>
                     <Text style={[stylesMain.subHeading2, { color: '#C5C5C5' }]}>Upcoming</Text>
-                    <ScrollView horizontal={true} style={{ flex: 1, paddingTop: 20, paddingBottom: 20 }}>
-                        <TouchableOpacity onPress={() => { setVisible(true) }} style={[stylesMain.upcomingBox, { width: windowWidth / 1.5 }]}>
+                    <ScrollView horizontal={true} style={{ flex: 1, margin:20}}>
+                        <TouchableOpacity onPress={() => { setVisible(true) }} style={[stylesMain.upcomingBox, { width: windowWidth / 1.5}]}>
                             <Text style={[stylesMain.subHeading3]}>1 Hour Studio Time</Text>
                             <Text style={[stylesMain.upcomingText]}>April 15th, 2021</Text>
-                            <Text style={[stylesMain.upcomingText]}>11:00 - 12:00 GMT-Z</Text>
+                            <Text style={[stylesMain.upcomingText]}>11:00 - 12:00 GMT-7</Text>
                             <View style={{ alignItems: 'flex-end' }} >
-                                <AntDesign name="clockcircleo" color={'#464A85'} size={40} />
+                                <AntDesign name="clockcircleo" color={'#464A85'} size={30} />
                             </View>
                         </TouchableOpacity>
 
-                        <TouchableOpacity style={[stylesMain.upcomingBox, { width: windowWidth / 1.5 }]}>
-                            <Text style={[stylesMain.subHeading3]}>1 Hour Studio Time</Text>
+                        <TouchableOpacity style={[stylesMain.upcomingBox, { width: windowWidth / 1.5}]}>
+                            <Text style={[stylesMain.subHeading3]}>2 Hour Studio Time</Text>
                             <Text style={[stylesMain.upcomingText]}>April 15th, 2021</Text>
-                            <Text style={[stylesMain.upcomingText]}>11:00 - 12:00 GMT-Z</Text>
+                            <Text style={[stylesMain.upcomingText]}>11:00 - 12:00 GMT-7</Text>
                             <View style={{ alignItems: 'flex-end' }} >
-                                <AntDesign name="clockcircleo" color={'#464A85'} size={40} />
+                                <AntDesign name="clockcircleo" color={'#464A85'} size={30} />
                             </View>
                         </TouchableOpacity>
                     </ScrollView>
-                    <Text style={[stylesMain.subHeading2, { color: '#C5C5C5', marginBottom: 15 }]}>Creator Package</Text>
+                    <Text style={[stylesMain.subHeading2, { color: '#C5C5C5', marginBottom: 15, marginTop: 15  }]}>Creator Package</Text>
                     <TouchableOpacity style={[stylesMain.upcomingBox, { width: windowWidth / 1.5, backgroundColor: '#464A85' }]}>
                         <View style={{ borderRadius: 36, backgroundColor: '#C4C4C4', width: windowWidth / 5, flexDirection: 'row', justifyContent: 'center', textAlignVertical: 'center' }}>
                             <Text style={{ fontSize: 11, fontFamily: 'Montserrat-Bold', color: '#464A85' }}>ACTIVE</Text>
