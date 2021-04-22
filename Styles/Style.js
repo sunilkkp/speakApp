@@ -231,7 +231,8 @@ export const stylesMain = StyleSheet.create({
         borderBottomColor:'#ECECEC', 
         borderBottomWidth:2, 
         marginTop:13, 
-        marginBottom:18
+        marginBottom:18,
+        marginHorizontal:20
     },
     imgBoxStyle:{
         backgroundColor:'#464A85', 
@@ -334,7 +335,7 @@ export const stylesMain = StyleSheet.create({
         margin:15,
         marginLeft:10,
         marginRight:10,
-        shadowColor: '#FEFEFE',
+        shadowColor: '#EAEAEA',
         shadowOffset: {
             width: 0,
             height: 6,
@@ -502,4 +503,11 @@ export const stylesMain = StyleSheet.create({
         flexDirection:"row", 
         justifyContent:"space-between" 
     },
+    creaeterPakage: { 
+        borderRadius: 36, 
+        backgroundColor: '#C4C4C4', 
+        flexDirection: 'row', 
+        justifyContent: 'center', 
+        textAlignVertical: 'center' 
+    }
 })

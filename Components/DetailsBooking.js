@@ -55,6 +55,7 @@ const DetailsBooking = ({ navigation }) => {
     const { currentdate } = useDate();
     const sheetRef = React.createRef();
     const fall = new Animated.Value(1)
+    const windowHeight = Dimensions.get('window').height;
 
 
     const renderInner = () => (
@@ -92,7 +93,7 @@ const DetailsBooking = ({ navigation }) => {
     );
     return (
         <ScrollView style={{ backgroundColor: "#fff" }}>
-            <SafeAreaView style={[stylesMain.container]} >
+            <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
                 <BottomSheet
                     ref={sheetRef}
                     snapPoints={[600, 0]}
@@ -179,7 +180,7 @@ const DetailsBooking = ({ navigation }) => {
                                 </TouchableOpacity>
                             </View>
                         </View>
-                        <View style={{ marginBottom: 30, margin: 30, marginTop: 0 }}>
+                        <View style={{ marginBottom: 40, margin: 30, marginTop: 0 }}>
                             <View style={stylesMain.bottonLogin}>
                                 <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>
                                     <Text style={stylesMain.bottmButn}> Book</Text>
