@@ -13,11 +13,12 @@ import StudioTour from '../Components/StudioTour';
 import Finised from '../Components/Finised';
 import Details from '../Components/Details';
 import DetailsBooking from '../Components/DetailsBooking';
-
+import SettingSetting from '../Components/SettingSetting';
 const AuthStack = createStackNavigator();
 const AuthNavigator = ({ navigation }) => {
     return (
         <AuthStack.Navigator screenOptions={{ headerShown: false }}>
+            <AuthStack.Screen name={"SettingSetting"} component={SettingSetting} />
             <AuthStack.Screen name={"CreateAccount"} component={CreateAccount} />
             <AuthStack.Screen name={'CreateAccountWithEmail'} component={CreateAccountWithEmail} />
             <AuthStack.Screen name={'Login'} component={Login} />

@@ -5,7 +5,7 @@ import AntDesign from 'react-native-vector-icons/AntDesign';
 import { Input, Overlay } from 'react-native-elements';
 
 
-const Profile = () => {
+const Profile = ({ navigation }) => {
     const windowWidth = Dimensions.get('window').width;
     const [visible, setVisible] = useState(false)
     return (
@@ -58,7 +58,7 @@ const Profile = () => {
                     </ScrollView>
                     <View style={{ marginLeft: 30 }}>
                         <Text style={[stylesMain.subHeading2, { color: '#C5C5C5', marginBottom: 0, marginTop: 10 }]}>Creator Package</Text>
-                        <TouchableOpacity onPress={()=> alert('sddddddddddd')} style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#464A85', marginLeft: 0 }]}>
+                        <TouchableOpacity onPress={()=> navigation.navigate('Details')} style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#464A85', marginLeft: 0 }]}>
                             <View style={[stylesMain.creaeterPakage, {width: windowWidth / 4.4}]}>
                                 <Text style={{ fontSize: 11, fontFamily: 'Montserrat-Bold', color: '#464A85', padding:5 }}>ACTIVE</Text>
                             </View>
