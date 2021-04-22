@@ -502,4 +502,29 @@ export const stylesMain = StyleSheet.create({
         flexDirection:"row", 
         justifyContent:"space-between" 
     },
+    // 22/04
+    subsettingbox:{
+        borderRadius:14, 
+        padding:20, 
+        backgroundColor:'#F6F6F6',
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 2,
+        },
+        shadowOpacity: 0.25,
+        shadowRadius: 3.84,
+
+        elevation: 3,
+    },
+    subboxTxt:{
+        color:'#7B7EA7',
+        fontFamily:"Montserrat-Medium", 
+        fontSize:14, 
+    },
+    subboxTouch:{
+        flexDirection:'row', 
+        justifyContent:'space-between',
+        paddingBottom:10
+    }
 })
