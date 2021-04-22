@@ -1,18 +1,19 @@
 import React, { useState } from "react";
 import { Dimensions } from 'react-native';
-import { SafeAreaView, View, Text, TouchableOpacity, ScrollView, Switch } from 'react-native';
+import { SafeAreaView, View, Text, TouchableOpacity, ScrollView, Switch, Modal } from 'react-native';
 import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 import ToggleSwitch from 'toggle-switch-react-native';
 import { Input, Overlay } from 'react-native-elements';
-import * as RNLocalize from 'react-native-localize'
+// import LangPicker from 'c'
+
 const SettingSetting = () => {
     const windowWidth = Dimensions.get('window').width;
-    const [visibleCal, setVisibleCal] = useState(false)
-    const translationGetters = {
-        en: () => ,
-        // nl: () => require('./src/translations/nl.json')
-      }
+    const [chooseLang, setshooseLang] = useState('English');
+    const [visibleLang, setVisibleLang] = useState(false)
+    const changeModalVisibility = (bool)=>{
+        setVisibleLang(bool)
+    }
     return (
         <SafeAreaView style={[stylesMain.mainContent, { backgroundColor: '#F6F6F6' }]} >
             <ScrollView>
@@ -62,10 +63,10 @@ const SettingSetting = () => {
                             </View>
                         </View>
 
-                        <TouchableOpacity onPress={() => { setVisibleCal(true) }} style={[stylesMain.subboxTouch]}>
+                        <TouchableOpacity onPress={() => { changeModalVisibility(true) }} style={[stylesMain.subboxTouch]}>
                             <Text style={[stylesMain.subboxTxt]}>Language</Text>
                             <View style={{ flexDirection: 'row' }}>
-                                <Text style={[stylesMain.subboxTxt]}>English</Text>
+                                <Text style={[stylesMain.subboxTxt]}>{chooseLang}</Text>
                                 <Icon style={{ paddingTop: 2 }} name="right" size={18} color="#464A85" />
                             </View>
                         </TouchableOpacity>
@@ -145,11 +146,23 @@ const SettingSetting = () => {
                         </View>
                     </View>
                 </View>
-                <Overlay overlayStyle={[{ backgroundColor: '#E2E2E2', flex: 1, width: windowWidth }]} isVisible={visibleCal} onBackdropPress={() => setVisibleCal({ visibleCal: !visibleCal })}>
+                <Modal
+                overlayStyle={[{ backgroundColor: '#E2E2E2', flex: 1, width: windowWidth }]}
+                    transparent={true}
+                    animationType='fade'
+                    visible={visibleLang}
+                    nRequestClose={()=> changeModalVisibility(false)}
+                >
+<View>
+    <Text>kjdkj</Text>
+</View>
+                </Modal>
+                
+                {/* <Overlay overlayStyle={[{ backgroundColor: '#E2E2E2', flex: 1, width: windowWidth }]} isVisible={visibleLang} onBackdropPress={() => setVisibleLang({ visibleLang: !visibleLang })}>
                     <ScrollView>
                         <View style={[{backgroundColor: '#E2E2E2', }]}>
                             <View >
-                                <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleCal(false) }}  >
+                                <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleLang(false) }}  >
                                     <Icon name="arrowleft" size={25} color="#464A85" />
                                 </TouchableOpacity>
                             </View>
@@ -158,7 +171,7 @@ const SettingSetting = () => {
 
                         </View>
                     </ScrollView>
-                </Overlay>
+                </Overlay> */}
             </ScrollView>
         </SafeAreaView>
     )
