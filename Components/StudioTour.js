@@ -19,6 +19,7 @@ const StudioTour = ({ navigation }) => {
     const sheetRef = React.createRef();
     const [selectedValue, setSelectedValue] = useState('')
     const fall = new Animated.Value(1)
+    const windowHeight = Dimensions.get('window').height;
 
     const renderInner = () => (
         <View style={{ backgroundColor: "#F6F6F6", height: 570 }}>
@@ -54,7 +55,7 @@ const StudioTour = ({ navigation }) => {
 
     return (
         <ScrollView style={{ backgroundColor: "#fff" }}>
-            <SafeAreaView style={[stylesMain.container]} >
+            <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
                 <BottomSheet
                     ref={sheetRef}
                     snapPoints={[570, 0]}

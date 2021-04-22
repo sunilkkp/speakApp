@@ -367,7 +367,8 @@ export const stylesMain = StyleSheet.create({
          padding:7
     },
     detailsMain: { 
-        padding: 20, 
+        padding: 20,
+        paddingTop:0, 
         flexDirection: "row", 
         alignItems:"center", 
         justifyContent: "space-between" 
@@ -381,6 +382,7 @@ export const stylesMain = StyleSheet.create({
     detailCard: {
         backgroundColor:"#464A85", 
         padding:35,
+        
         shadowColor: "#000",
         shadowOffset: {
             width: 0,
