@@ -196,6 +196,12 @@ export const stylesMain = StyleSheet.create({
         fontSize:36, 
         fontFamily:'Montserrat-Bold'
     },
+    heading2:{
+        color:'#D1D2DD', 
+        fontSize:30,
+        paddingTop:20,
+        fontFamily:'Montserrat-Bold'
+    },
     touchCard1:{
         borderWidth: 4,
         borderRadius:36 ,
@@ -277,9 +283,9 @@ export const stylesMain = StyleSheet.create({
         color:'#464A85', 
     },
     arrowBtn:{
-        marginTop:60,
+        marginTop:40,
         borderWidth: 2, 
-        height:50,
+        padding:10,
         borderRadius:36,
         borderColor:'#9EA0BD',
         justifyContent:'center',
@@ -322,19 +328,21 @@ export const stylesMain = StyleSheet.create({
         color:'#464A85'
     },
     upcomingBox:{
-        backgroundColor:'#fff',
-        borderRadius:12, 
+        backgroundColor:'#FEFEFE',
+        borderRadius:12,
         padding:20, 
-        marginRight:20,
-        shadowColor: "#F6F6F6",
+        margin:15,
+        marginLeft:10,
+        marginRight:10,
+        shadowColor: '#FEFEFE',
         shadowOffset: {
             width: 0,
-            height: 4,
+            height: 6,
         },
-        shadowOpacity: 0.32,
-        shadowRadius: 5.46,
+        shadowOpacity: 0.37,
+        shadowRadius: 7.49,
         
-        elevation: 9,
+        elevation: 12,
     },
     upcomingText:{
         fontFamily:"Montserrat-Medium",

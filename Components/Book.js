@@ -8,7 +8,7 @@ const Book = ({ navigation }) => {
         <SafeAreaView style={[stylesMain.mainContent,{ backgroundColor:'#fff'}]} >
              <ScrollView style={[stylesMain.scrollView1]}>
                 <View style={{flex:0.5,paddingHorizontal: 25,paddingBottom:40, backgroundColor:'#464A85', }}>
-                    <Text style={[stylesMain.heading1, {color:'#fff', paddingTop:15}]}>Book</Text>
+                    <Text style={[stylesMain.heading2,]}>Book</Text>
                     <Text style={{color:'#9C9EBB',paddingTop:8, width:windowWidth/1.5}}>
                     Book a studio time on our studio with your creator package!
                     </Text>
@@ -25,16 +25,16 @@ const Book = ({ navigation }) => {
                                     </View>
                                 </View>
                            {/*  */}
-                            <View style={{paddingTop:50,marginHorizontal: 30 ,justifyContent:'space-between', flexDirection:'row'}}>
-                                <TouchableOpacity onPress={() => navigation.navigate('DetailsBooking')} style={[stylesMain.imgBoxStyle,{width:windowWidth/2.8, backgroundColor:'#DBEF1C' }]}>
-                                    <View style={{padding:25,alignItems:'center'}}>
+                            <View style={{paddingTop:50 ,justifyContent:'center', flexDirection:'row'}}>
+                                <TouchableOpacity onPress={() => navigation.navigate('DetailsBooking')} style={[stylesMain.imgBoxStyle,{width:windowWidth/2.8, backgroundColor:'#DBEF1C',margin:10}]}>
+                                    <View style={{paddingTop:20,paddingBottom:15,alignItems:'center'}}>
                                     <Image source={require('../assets/bookmike.png')} />
-                                    <Text style={[stylesMain.buttonText,{marginTop:20}]}>2 Hour</Text>
+                                    <Text style={[stylesMain.buttonText,{marginTop:20}]}>1 Hour</Text>
                                     <Text style={[stylesMain.buttonText]}>Studio Time</Text>
                                     </View>
                                 </TouchableOpacity>
-                                <TouchableOpacity style={[stylesMain.imgBoxStyle,{width:windowWidth/2.9, backgroundColor:'#DBEF1C' }]}>
-                                    <View style={{padding:25,alignItems:'center'}}>
+                                <TouchableOpacity style={[stylesMain.imgBoxStyle,{width:windowWidth/2.9, backgroundColor:'#DBEF1C',margin:10 }]}>
+                                    <View style={{paddingTop:20,paddingBottom:15,alignItems:'center'}}>
                                     <Image source={require('../assets/bookmike.png')} />
                                     <Text style={[stylesMain.buttonText,{marginTop:20}]}>2 Hour</Text>
                                     <Text style={[stylesMain.buttonText]}>Studio Time</Text>
@@ -48,7 +48,6 @@ const Book = ({ navigation }) => {
                                 <View style={{flexDirection:'row'}}>
                                 <Text style={[stylesMain.arrowBtnTxt, {fontFamily: 'Montserrat-Regular',}]}>Left to book:</Text><Text style={[stylesMain.arrowBtnTxt]}> 4 hours</Text>
                                 </View>
-                              
                             </View>
                             </View>
 
