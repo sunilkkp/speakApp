@@ -359,6 +359,7 @@ export const stylesMain = StyleSheet.create({
         paddingTop: 10, paddingBottom: 10
     },
     creditValue1: {
+        paddingBottom:10,
         fontFamily: 'Montserrat-Medium',
         fontSize: 14,
         color: '#C1C2D4',
