@@ -8,6 +8,8 @@ import { Input, Overlay } from 'react-native-elements';
 const Profile = ({ navigation }) => {
     const windowWidth = Dimensions.get('window').width;
     const [visible, setVisible] = useState(false)
+    const [visibleCard, setVisibleCard] = useState(false)
+
     return (
         <SafeAreaView style={[stylesMain.mainContent, { backgroundColor: '#F6F6F6' }]} >
             <ScrollView style={[stylesMain.scrollView1, , { marginBottom: 20 }]}>
@@ -58,9 +60,9 @@ const Profile = ({ navigation }) => {
                     </ScrollView>
                     <View style={{ marginLeft: 30 }}>
                         <Text style={[stylesMain.subHeading2, { color: '#C5C5C5', marginBottom: 0, marginTop: 10 }]}>Creator Package</Text>
-                        <TouchableOpacity onPress={()=> navigation.navigate('Details')} style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#464A85', marginLeft: 0 }]}>
-                            <View style={[stylesMain.creaeterPakage, {width: windowWidth / 4.4}]}>
-                                <Text style={{ fontSize: 11, fontFamily: 'Montserrat-Bold', color: '#464A85', padding:5 }}>ACTIVE</Text>
+                        <TouchableOpacity onPress={() => navigation.navigate('ProfileDetails')} style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#464A85', marginLeft: 0 }]}>
+                            <View style={[stylesMain.creaeterPakage, { width: windowWidth / 4.4 }]}>
+                                <Text style={{ fontSize: 11, fontFamily: 'Montserrat-Bold', color: '#464A85', padding: 5 }}>ACTIVE</Text>
                             </View>
                             <View style={{ justifyContent: "space-between", flexDirection: 'row' }}>
                                 <Text style={[stylesMain.subHeading1, { marginTop: 15 }]}>Basic Membership</Text>
@@ -68,14 +70,14 @@ const Profile = ({ navigation }) => {
                             </View>
                         </TouchableOpacity>
 
-                        <View style={{marginTop:15}}>
+                        <View style={{ marginTop: 15 }}>
                             <Text style={[stylesMain.subHeading2, { color: '#C5C5C5', marginBottom: 0 }]}>Wallet</Text>
-                            <TouchableOpacity style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#191919', marginLeft: 0, paddingHorizontal:25}]}>
+                            <TouchableOpacity onPress={() => { setVisibleCard(true) }} style={[stylesMain.upcomingBox, { width: windowWidth / 1.4, backgroundColor: '#191919', marginLeft: 0, paddingHorizontal: 25 }]}>
                                 <View style={{ justifyContent: "space-between", flexDirection: 'row' }}>
-                                    <Text style={[stylesMain.subHeading1, { marginTop: 15, color:"#979797" }]}>Credit Card</Text>
+                                    <Text style={[stylesMain.subHeading1, { marginTop: 15, color: "#979797" }]}>Credit Card</Text>
                                     <Image style={{ marginTop: 8 }} source={require('../assets/image2.png')} />
                                 </View>
-                                <Text style={[stylesMain.subHeading1, { paddingTop: 40, color:"#979797" }]}>0000 0000 0000 0000</Text>
+                                <Text style={[stylesMain.subHeading1, { paddingTop: 40, color: "#979797" }]}>0000 0000 0000 0000</Text>
                             </TouchableOpacity>
                         </View>
                     </View>
@@ -108,6 +110,40 @@ const Profile = ({ navigation }) => {
                                 <TouchableOpacity onPress={() => { setVisible(false) }} style={[stylesMain.popschedule, { borderColor: '#EB5555', paddingHorizontal: 35 }]}>
                                     <Text style={[stylesMain.creditbtn1, { color: '#EB5555' }]}>Cencel</Text>
                                 </TouchableOpacity >
+                            </View>
+                        </View>
+                    </Overlay>
+
+                    <Overlay overlayStyle={[stylesMain.overlayStyle, { backgroundColor: '#1A1A1B', borderRadius: 10 }]} isVisible={visibleCard} onBackdropPress={() => setVisibleCard({ visibleCard: !visibleCard })}>
+                        <View style={{ paddingHorizontal: 15, padding: 15 }}>
+                            <Text style={[stylesMain.amuntText, { color: "#F6F6F6" }]}>Your Credit Card</Text>
+                        </View>
+                        <View style={stylesMain.overCard}>
+                            <View style={{ justifyContent: "space-between", flexDirection: 'row' }}>
+                                <Text style={[stylesMain.totalText, { color: "#979797", fontSize: 14 }]}>Credit Card</Text>
+                                <Image source={require('../assets/image2.png')} />
+                            </View>
+                            <View style={{marginTop:40}}>
+                                <Text style={stylesMain.cardBody}>0000 0000 0000 0000</Text>
+                            </View>
+                        </View>
+                        <View style={{ paddingHorizontal: 15, padding: 15 }}>
+                            <View style={{flexDirection:"row", justifyContent:"space-between"}}>
+                                <Text style={[stylesMain.totalText, { color: "#979797", fontSize: 14 }]}>Name</Text>
+                                <Text style={[stylesMain.cardBody, {fontSize:13}]}>LOREM IPSUM D S AMET</Text>
+                            </View>
+                            <View style={{flexDirection:"row", justifyContent:"space-between", paddingVertical:15}}>
+                                <Text style={[stylesMain.totalText, { color: "#979797", fontSize: 14 }]}>Number</Text>
+                                <Text style={[stylesMain.cardBody, {fontSize:13}]}>0000 0000 0000 0000</Text>
+                            </View>
+                            <View style={{flexDirection:"row", justifyContent:"space-between"}}>
+                                <Text style={[stylesMain.totalText, { color: "#979797", fontSize: 14 }]}>Due Date</Text>
+                                <Text style={[stylesMain.cardBody, {fontSize:13}]}>05/2025</Text>
+                            </View>
+                            <View style={{alignItems:"center", marginVertical:15}}>
+                                <TouchableOpacity style={stylesMain.editButtton} onPress={()=>alert('Success')}>
+                                    <Text style={[stylesMain.cardBody, {fontSize:14}]}>Edit info</Text>
+                                </TouchableOpacity>
                             </View>
                         </View>
                     </Overlay>

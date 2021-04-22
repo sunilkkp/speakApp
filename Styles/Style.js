@@ -353,7 +353,35 @@ export const stylesMain = StyleSheet.create({
     overlayStyle: {
         width: '90%',
         paddingHorizontal: 15,
-        paddingVertical: 20
+        paddingVertical: 20,
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.34,
+        shadowRadius: 6.27,
+        elevation: 10,
+    },
+    editButtton: {
+        marginTop:30, 
+        borderWidth:1, 
+        borderColor:"#BFBFC0", 
+        padding:5, 
+        borderRadius:15, 
+        paddingHorizontal:30
+    },
+    cardBody: { 
+        color: "#B9B9B9", 
+        fontSize: 16, 
+        fontFamily:"Montserrat-Bold" 
+    },
+    overCard:{ 
+        backgroundColor: "#2B2B2C", 
+        margin: 25, 
+        borderRadius: 10, 
+        padding: 25, 
+        marginTop: 20 
     },
     creditValue1Space: {
         paddingTop: 10, paddingBottom: 10
@@ -510,6 +538,33 @@ export const stylesMain = StyleSheet.create({
         flexDirection: 'row', 
         justifyContent: 'center', 
         textAlignVertical: 'center' 
+    },
+
+    detailCardActive: {
+        backgroundColor: "#464A85",
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 5,
+        },
+        shadowOpacity: 0.34,
+        shadowRadius: 6.27,
+        elevation: 10,
+        bottom: 0,
+        borderRadius: 15,
+        padding:30,
+        paddingTop:20,
+        paddingVertical:50,
+        marginTop:50
+    },
+
+    activeTex: {
+        alignItems:"center", 
+        backgroundColor:"#c4c4c4", 
+        margin:10, 
+        borderRadius:10, 
+        padding:4, 
+        paddingHorizontal:20
     },
     
     // 22/04
