@@ -20,6 +20,7 @@ const Details = ({ navigation }) => {
     const sheetRef = React.createRef();
     const [selectedValue, setSelectedValue] = useState('')
     const fall = new Animated.Value(1)
+    const windowHeight = Dimensions.get('window').height;
 
     const renderInner = () => (
         <View style={{ backgroundColor: "#F6F6F6", height: 600 }}>
@@ -54,7 +55,7 @@ const Details = ({ navigation }) => {
 
     return (
         <ScrollView style={{ backgroundColor: "#fff" }}>
-            <SafeAreaView style={[stylesMain.container]} >
+            <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
                 <BottomSheet
                     ref={sheetRef}
                     snapPoints={[600, 0]}
@@ -98,7 +99,7 @@ const Details = ({ navigation }) => {
                         </View>
                     </ImageBackground>
                 </View>
-                <View style={{ marginTop: 50, width: 210, marginLeft: 10 }}>
+                <View style={{ marginTop: 30, width: 210, marginLeft: 10 }}>
                     <View>
                         <Text style={stylesMain.featureBoxStyle}>Features</Text>
                     </View>
@@ -110,7 +111,7 @@ const Details = ({ navigation }) => {
                         <Text style={[stylesMain.featureBoxStyle, { fontSize: 13 }]}>• Monetization opportunities</Text>
                     </View>
                 </View>
-                <View style={{ width: "75%", marginBottom: 20 }}>
+                <View style={{ width: "75%", marginBottom: 30 }}>
                     <View style={stylesMain.bottonLogin}>
                         <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>
                             <Text style={stylesMain.bottmButn}> Purchase</Text>

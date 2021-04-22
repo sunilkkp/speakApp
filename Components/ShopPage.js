@@ -1,8 +1,6 @@
-import React, { useState } from 'react';
-import { SafeAreaView, View, Text, Image, TouchableOpacity, TextInput, ScrollView, Dimensions } from 'react-native';
+import React from 'react';
+import { SafeAreaView, View, Text, Image, TouchableOpacity, Dimensions } from 'react-native';
 import { stylesMain } from '../Styles/Style';
-import  TabNavigation  from '../Navigators/TabNavigation';
-import { red100 } from 'react-native-paper/lib/typescript/styles/colors';
 
 const ShopPage = ({navigation}) => {
     const goNextButton = () => {
