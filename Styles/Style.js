@@ -214,7 +214,7 @@ export const stylesMain = StyleSheet.create({
     },
     subHeading1: {
         fontFamily: 'Montserrat-Bold',
-        fontSize: 18,
+        fontSize: 17,
         color: '#F6F6F6',
     },
     subHeading2: {
@@ -264,6 +264,11 @@ export const stylesMain = StyleSheet.create({
         shadowRadius: 6.68,
 
         elevation: 11,
+    },
+    crdNo:{
+        borderWidth:2, 
+        borderRadius:25, 
+        marginTop:20
     },
     cardDemopart1: {
         flexDirection: 'row',
