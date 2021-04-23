@@ -15,7 +15,7 @@ import Details from '../Components/Details';
 import DetailsBooking from '../Components/DetailsBooking';
 import SettingSetting from '../Components/SettingSetting';
 import ProfileDetails from '../Components/ProfileDetails';
-
+import Contact from '../Components/Contact';
 const AuthStack = createStackNavigator();
 const AuthNavigator = ({ navigation }) => {
     return (
@@ -43,6 +43,8 @@ const AuthNavigator = ({ navigation }) => {
             }}
                 name={'Finised'} component={Finised}
             />
+            
+            <AuthStack.Screen name={"Contact"} component={Contact} />
             <AuthStack.Screen name={'TabNavigation'} component={TabNavigation} />
             <AuthStack.Screen name={'Details'} component={Details} />
             <AuthStack.Screen name={'DetailsBooking'} component={DetailsBooking} />

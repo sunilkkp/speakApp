@@ -5,15 +5,62 @@ import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 import ToggleSwitch from 'toggle-switch-react-native';
 import { Input, Overlay } from 'react-native-elements';
-// import LangPicker from 'c'
 
-const SettingSetting = () => {
+const OPTIONS = ['English','Portuguese','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','English','Portuguese','US','Hindi'];
+const OPTIONSTIME = ['none','60min','55min','50min','40min','35min','30min'];
+const SettingSetting = ({navigation}) => {
     const windowWidth = Dimensions.get('window').width;
     const [chooseLang, setshooseLang] = useState('English');
-    const [visibleLang, setVisibleLang] = useState(false)
+    const [visibleLang, setVisibleLang] = useState(false);
+
     const changeModalVisibility = (bool)=>{
         setVisibleLang(bool)
     }
+    const changeModalVisibilityTime = (bool)=>{
+        setVisibleTime(bool)
+    }
+    const onPressLang = (option,index)=>{
+        setData(option)
+    }
+    const setData = (option)=>{
+        setVisibleLang(false)
+        setshooseLang(option)
+    }
+    const option = OPTIONS.map((item, index)=>{
+        return(
+            <TouchableOpacity key ={index} onPress={()=>onPressLang(item,index)}>
+                <View style={{justifyContent:'space-between',width:windowWidth/1.15,flexDirection:'row', padding:10 }}>
+                    <Text >{item}</Text>
+                    <Icon style={index === '2' ? {display:'flex'} : {display:'none'}} name="check" id={'iconId'+index} size={18} color="#464A85" />
+                </View>
+            </TouchableOpacity>
+        )
+    })
+    // 
+    const [chooseTime, setshooseTime] = useState('60min');
+    const [visibleTime, setVisibleTime] = useState(false);
+    const onPressTime = (optionTime,index)=>{
+        const clicked = index;
+        console.log(clicked)
+        setTime(optionTime)
+    }
+    const setTime = (optionTime)=>{
+        setVisibleTime(false)
+        setshooseTime(optionTime)
+    }
+    const optionTime = OPTIONSTIME.map((item, index)=>{
+        return(
+            <TouchableOpacity key ={index} onPress={()=>onPressTime(item,index)}>
+                <View style={{justifyContent:'space-between',width:windowWidth/1.15,flexDirection:'row', padding:10 }}>
+                    <Text >{item}</Text>
+                    <Icon style={index === '2' ? {display:'flex'} : {display:'none'}} name="check" id={'iconId'+index} size={18} color="#464A85" />
+                </View>
+            </TouchableOpacity>
+        )
+    })
+    // 
+
+    //
     return (
         <SafeAreaView style={[stylesMain.mainContent, { backgroundColor: '#F6F6F6' }]} >
             <ScrollView>
@@ -55,14 +102,13 @@ const SettingSetting = () => {
                 <View style={{ paddingHorizontal: 20, padding: 20 }}>
                     <View style={[stylesMain.subsettingbox]}>
                         <Text style={[stylesMain.creditValue1, { alignSelf: 'center' }]}>Settings</Text>
-                        <View style={[stylesMain.subboxTouch]}>
+                    <TouchableOpacity onPress={() => { changeModalVisibilityTime(true) }} style={[stylesMain.subboxTouch]}>   
                             <Text style={[stylesMain.subboxTxt]}>Calendar Reminder</Text>
                             <View style={{ flexDirection: 'row' }}>
-                                <Text style={[stylesMain.subboxTxt]}>60min</Text>
+                                <Text style={[stylesMain.subboxTxt]}>{chooseTime}</Text>
                                 <Icon style={{ paddingTop: 2 }} name="right" size={18} color="#464A85" />
-                            </View>
                         </View>
-
+                    </TouchableOpacity>
                         <TouchableOpacity onPress={() => { changeModalVisibility(true) }} style={[stylesMain.subboxTouch]}>
                             <Text style={[stylesMain.subboxTxt]}>Language</Text>
                             <View style={{ flexDirection: 'row' }}>
@@ -141,37 +187,45 @@ const SettingSetting = () => {
                                 />
                             </View>
                         </View>
-                        <View style={[stylesMain.subboxTouch]}>
-                            <Text style={[stylesMain.subboxTxt]}>Log Out</Text>
-                        </View>
                     </View>
                 </View>
-                <Modal
-                overlayStyle={[{ backgroundColor: '#E2E2E2', flex: 1, width: windowWidth }]}
-                    transparent={true}
-                    animationType='fade'
-                    visible={visibleLang}
-                    nRequestClose={()=> changeModalVisibility(false)}
-                >
-<View>
-    <Text>kjdkj</Text>
-</View>
-                </Modal>
-                
-                {/* <Overlay overlayStyle={[{ backgroundColor: '#E2E2E2', flex: 1, width: windowWidth }]} isVisible={visibleLang} onBackdropPress={() => setVisibleLang({ visibleLang: !visibleLang })}>
+                <Overlay overlayStyle={[{ backgroundColor: '#F6F6F6',  width: windowWidth,margin: 0, padding: 0}]}  isVisible={visibleLang} onBackdropPress={() => setVisibleLang({ visibleLang: !visibleLang })}>
                     <ScrollView>
-                        <View style={[{backgroundColor: '#E2E2E2', }]}>
+                        <View style={[{backgroundColor: '#DFE0E7', width:windowWidth ,paddingTop:12,paddingBottom:12}]}>
                             <View >
                                 <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleLang(false) }}  >
                                     <Icon name="arrowleft" size={25} color="#464A85" />
                                 </TouchableOpacity>
                             </View>
                         </View>
-                        <View>
-
+                        <View >
+                        <TouchableOpacity >
+                            <View >
+                            <Text >{option}</Text>
+                            </View>
+                            </TouchableOpacity>
                         </View>
                     </ScrollView>
-                </Overlay> */}
+                </Overlay>
+
+                <Overlay overlayStyle={[{ backgroundColor: '#F6F6F6', flex: 1, width: windowWidth,margin: 0, padding: 0}]} isVisible={visibleTime} onBackdropPress={() => setVisibleTime({ visibleTime: !visibleTime })}>
+                    <ScrollView>
+                        <View style={[{backgroundColor: '#DFE0E7', }]}>
+                            <View >
+                                <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleTime(false) }}  >
+                                    <Icon name="arrowleft" size={25} color="#464A85" />
+                                </TouchableOpacity>
+                            </View>
+                        </View>
+                        <View >
+                        <TouchableOpacity >
+                            <View >
+                            <Text >{optionTime}</Text>
+                            </View>
+                            </TouchableOpacity>
+                        </View>
+                    </ScrollView>
+                </Overlay>
             </ScrollView>
         </SafeAreaView>
     )
