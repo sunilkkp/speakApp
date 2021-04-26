@@ -20,11 +20,10 @@ const MeetStudio = ({ navigation }) => {
                     </TouchableOpacity>
                 </View>
                 <View style={{ marginTop: 15 }}>
-                    <Text style={[stylesMain.bottmButn, { color: "#F6F6F6", fontSize: 14 }]}>Maybe later</Text>
+                    <TouchableOpacity onPress={()=> navigation.navigate('TabNavigation')}>
+                        <Text style={[stylesMain.bottmButn, { color: "#F6F6F6", fontSize: 14 }]}>Maybe Later</Text>
+                    </TouchableOpacity>
                 </View>
-                {/* <View style={{marginTop:100}}>
-                    <Image source={require('../assets/logo.png')} />
-                </View> */}
             </ImageBackground>
         </SafeAreaView>
     )
