@@ -299,6 +299,14 @@ export const stylesMain = StyleSheet.create({
         color: 'green',
         position: "relative",
     },
+    arrowBtn1: {
+        marginTop: 40,
+        borderWidth: 2,
+        padding: 10,
+        borderRadius: 36,
+        borderColor: '#9EA0BD',
+        position: "relative",
+    },
     container__arrow: {
         height: 16,
         width: 16,
@@ -596,5 +604,32 @@ export const stylesMain = StyleSheet.create({
         flexDirection: 'row',
         justifyContent: 'space-between',
         paddingBottom: 10
+    },
+    contactBox:{
+        flexDirection:'row',
+        alignItems:'flex-start', 
+        padding:8,
+        paddingBottom:20
+    },
+    contacthalfcircle:{
+        overflow: 'hidden', 
+        position : 'absolute',
+        borderTopLeftRadius:180,
+        borderTopRightRadius:180, 
+        backgroundColor:'#F6F6F6', 
+    },
+    contactIcon:{
+        marginRight:15, 
+        textAlignVertical:'center'
+    },
+    contactsubheading:{
+            fontFamily: "Montserrat-Medium",
+            fontSize:12,
+            color: "#464A85"
+    },
+    contactheading:{
+        fontFamily: "Montserrat-Bold",
+        fontSize: 16,
+        color: '#464A85'
     }
 })
