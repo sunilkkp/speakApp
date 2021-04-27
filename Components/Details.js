@@ -67,9 +67,12 @@ const Details = ({ navigation }) => {
                     enabledGestureInteraction={true}
                     enabledInnerScrolling={true}
                 />
-                <View style={stylesMain.container}>
-                    <ImageBackground style={[stylesMain.backImage, { width: windowWidth }]} source={require('../assets/Rectan19.png')}>
-                        <View style={stylesMain.detailsMain}>
+            <View style={{flexDirection:'column', justifyContent:'flex-start', height:windowHeight}}>
+                <View style={[stylesMain.container]}>
+                    <ImageBackground style={[stylesMain.backImage, { width: windowWidth, flexDirection:'column', justifyContent:'flex-start'}]} 
+                    source={require('../assets/Rectan19.png')}
+                    >
+                        <View style={[stylesMain.detailsMain,{paddingTop:20}]}>
                             <View style={{ flex: 0.4 }}>
                                 <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => navigation.goBack()}>
                                     <Icon name="arrowleft" size={25} color="#464A85" />
@@ -82,7 +85,7 @@ const Details = ({ navigation }) => {
                         <View style={stylesMain.detailCard}>
                             <Image source={require('../assets/MaskGroup.png')} />
                         </View>
-                        <View style={stylesMain.cardBorder}>
+                        <View style={[stylesMain.cardBorder, { bottom: windowHeight/1.9, borderColor:'#DDDDDD'}]}>
                             <Text></Text>
                         </View>
                         <View style={{ marginTop: 15 }}>
@@ -97,13 +100,11 @@ const Details = ({ navigation }) => {
                         <View style={{ marginTop: 5 }}>
                             <Text style={stylesMain.cardTextBaisic}> $100</Text>
                         </View>
-                    </ImageBackground>
-                </View>
-                <View style={{ marginTop: 30, width: 210, marginLeft: 10 }}>
+                        <View style={{ width: 210, marginLeft: 10,marginTop: 25  }}>
                     <View>
                         <Text style={stylesMain.featureBoxStyle}>Features</Text>
                     </View>
-                    <View style={{ marginTop: 20 }}>
+                    <View style={{ marginTop: 10 }}>
                         <Text style={[stylesMain.featureBoxStyle, { fontSize: 13 }]}>• Branding of your podcast</Text>
                         <Text style={[stylesMain.featureBoxStyle, { fontSize: 13 }]}>• Production of your podcast</Text>
                         <Text style={[stylesMain.featureBoxStyle, { fontSize: 13 }]}>• Distribution of your podcast</Text>
@@ -111,12 +112,19 @@ const Details = ({ navigation }) => {
                         <Text style={[stylesMain.featureBoxStyle, { fontSize: 13 }]}>• Monetization opportunities</Text>
                     </View>
                 </View>
-                <View style={{ width: "75%", marginBottom: 30 }}>
+                    </ImageBackground>
+                </View>
+  
+                <View style={{flexDirection:'row', justifyContent:'center'}}>
+                <View style={{ width: "75%", marginBottom: windowHeight/15 }}>
                     <View style={stylesMain.bottonLogin}>
                         <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>
                             <Text style={stylesMain.bottmButn}> Purchase</Text>
                         </TouchableOpacity>
                     </View>
+                </View>
+                </View>
+             
                 </View>
             </SafeAreaView>
         </ScrollView>

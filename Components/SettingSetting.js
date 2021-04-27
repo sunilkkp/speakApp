@@ -12,7 +12,8 @@ const SettingSetting = ({navigation}) => {
     const windowWidth = Dimensions.get('window').width;
     const [chooseLang, setshooseLang] = useState('English');
     const [visibleLang, setVisibleLang] = useState(false);
-
+    const [selectedValueLang, setselectedValueLang] = useState('5');
+    const [selectedValueTime, setselectedValueTime] = useState('5');
     const changeModalVisibility = (bool)=>{
         setVisibleLang(bool)
     }
@@ -20,18 +21,46 @@ const SettingSetting = ({navigation}) => {
         setVisibleTime(bool)
     }
     const onPressLang = (option,index)=>{
+        setselectedValueLang(index)
         setData(option)
     }
     const setData = (option)=>{
         setVisibleLang(false)
         setshooseLang(option)
     }
+    const [onDefaultClearSetting, setonDefaultClearSetting] = useState(false);
+    const [onDefaultEmail, setonDefaultEmail] = useState(false);
+    const [onDefaultReviewVisit, setonDefaultReviewVisit] = useState(false);
+    const [onDefaultPrompt, setonDefaultPrompt] = useState(false);
+    const [onDefaultAccessCalender, setonDefaultAccessCalender] = useState(false);
+    const switchClearSetting=(value)=>{
+        const toggleValue = (value==false ? false:true)
+        setonDefaultClearSetting(toggleValue)
+    }
+    const switchEmail=(value)=>{
+        const toggleValue = (value==false ? false:true)
+        setonDefaultEmail(toggleValue)
+    }
+    const switchReviewVisit=(value)=>{
+        const toggleValue = (value==false ? false:true)
+        setonDefaultReviewVisit(toggleValue)
+    }
+    const switchPrompt=(value)=>{
+        const toggleValue = (value==false ? false:true)
+        setonDefaultPrompt(toggleValue)
+    }
+    const switchAccessCalender=(value)=>{
+        const toggleValue = (value==false ? false:true)
+        setonDefaultAccessCalender(toggleValue)
+    }
+
     const option = OPTIONS.map((item, index)=>{
         return(
             <TouchableOpacity key ={index} onPress={()=>onPressLang(item,index)}>
-                <View style={{justifyContent:'space-between',width:windowWidth/1.15,flexDirection:'row', padding:10 }}>
+                <View style={{justifyContent:'space-between',width:windowWidth,flexDirection:'row', padding:10 }}>
                     <Text >{item}</Text>
-                    <Icon style={index === '2' ? {display:'flex'} : {display:'none'}} name="check" id={'iconId'+index} size={18} color="#464A85" />
+                    <Text style={{display:'none'}}>{selectedValueLang}</Text>
+                    <Icon style={[index === selectedValueLang ? {display:'flex'} : {display:'none'}]} name="check"  size={18} color="#464A85" />
                 </View>
             </TouchableOpacity>
         )
@@ -40,20 +69,21 @@ const SettingSetting = ({navigation}) => {
     const [chooseTime, setshooseTime] = useState('60min');
     const [visibleTime, setVisibleTime] = useState(false);
     const onPressTime = (optionTime,index)=>{
-        const clicked = index;
-        console.log(clicked)
+        setselectedValueTime(index)
         setTime(optionTime)
     }
     const setTime = (optionTime)=>{
         setVisibleTime(false)
         setshooseTime(optionTime)
     }
+    
     const optionTime = OPTIONSTIME.map((item, index)=>{
         return(
             <TouchableOpacity key ={index} onPress={()=>onPressTime(item,index)}>
-                <View style={{justifyContent:'space-between',width:windowWidth/1.15,flexDirection:'row', padding:10 }}>
+                <View style={{justifyContent:'space-between',width:windowWidth,flexDirection:'row', padding:10, }}>
                     <Text >{item}</Text>
-                    <Icon style={index === '2' ? {display:'flex'} : {display:'none'}} name="check" id={'iconId'+index} size={18} color="#464A85" />
+                    <Text style={{display:'none'}}>{selectedValueTime}</Text>
+                    <Icon style={index === selectedValueTime ? {display:'flex'} : {display:'none'}}  name="check" id={'iconId'+index} size={18} color="#464A85" />
                 </View>
             </TouchableOpacity>
         )
@@ -121,11 +151,11 @@ const SettingSetting = ({navigation}) => {
                             <Text style={[stylesMain.subboxTxt]}>Set confirmation emails</Text>
                             <View>
                                 <ToggleSwitch
-                                    isOn={false}
+                                    isOn={onDefaultEmail}
                                     onColor="#464A85"
                                     offColor="#E2E2E2"
                                     size="medium"
-                                    onToggle={isOn => console.log("changed to : ", isOn)}
+                                    onToggle={isOn => switchEmail(isOn)}
                                 />
                             </View>
                         </View>
@@ -134,11 +164,11 @@ const SettingSetting = ({navigation}) => {
                             <Text style={[stylesMain.subboxTxt]}>Clear setting</Text>
                             <View>
                                 <ToggleSwitch
-                                    isOn={true}
+                                    isOn={onDefaultClearSetting}
                                     onColor="#464A85"
                                     offColor="#E2E2E2"
                                     size="medium"
-                                    onToggle={isOn => console.log("changed to : ", isOn)}
+                                    onToggle={isOn => switchClearSetting(isOn)}
                                 />
                             </View>
                         </View>
@@ -155,11 +185,11 @@ const SettingSetting = ({navigation}) => {
                             <Text style={[stylesMain.subboxTxt]}>Prompt me to review visits</Text>
                             <View>
                                 <ToggleSwitch
-                                    isOn={false}
+                                    isOn={onDefaultReviewVisit}
                                     onColor="#464A85"
                                     offColor="#E2E2E2"
                                     size="medium"
-                                    onToggle={isOn => console.log("changed to : ", isOn)}
+                                    onToggle={isOn => switchReviewVisit(isOn)}
                                 />
                             </View>
                         </View>
@@ -167,11 +197,11 @@ const SettingSetting = ({navigation}) => {
                             <Text style={[stylesMain.subboxTxt]}>Prompt me to sign in to class</Text>
                             <View>
                                 <ToggleSwitch
-                                    isOn={false}
+                                    isOn={onDefaultPrompt}
                                     onColor="#464A85"
                                     offColor="#E2E2E2"
                                     size="medium"
-                                    onToggle={isOn => console.log("changed to : ", isOn)}
+                                    onToggle={isOn => switchPrompt(isOn)}
                                 />
                             </View>
                         </View>
@@ -179,11 +209,11 @@ const SettingSetting = ({navigation}) => {
                             <Text style={[stylesMain.subboxTxt]}>Allow access to calender</Text>
                             <View>
                                 <ToggleSwitch
-                                    isOn={true}
+                                    isOn={onDefaultAccessCalender}
                                     onColor="#464A85"
                                     offColor="#E2E2E2"
                                     size="medium"
-                                    onToggle={isOn => console.log("changed to : ", isOn)}
+                                    onToggle={isOn => switchAccessCalender(isOn)}
                                 />
                             </View>
                         </View>
@@ -191,7 +221,7 @@ const SettingSetting = ({navigation}) => {
                 </View>
                 <Overlay overlayStyle={[{ backgroundColor: '#F6F6F6',  width: windowWidth,margin: 0, padding: 0}]}  isVisible={visibleLang} onBackdropPress={() => setVisibleLang({ visibleLang: !visibleLang })}>
                     <ScrollView>
-                        <View style={[{backgroundColor: '#DFE0E7', width:windowWidth ,paddingTop:12,paddingBottom:12}]}>
+                        <View style={[{backgroundColor: '#DFE0E7', width:windowWidth ,paddingTop:12,paddingBottom:12, paddingHorizontal:10}]}>
                             <View >
                                 <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleLang(false) }}  >
                                     <Icon name="arrowleft" size={25} color="#464A85" />
@@ -210,7 +240,7 @@ const SettingSetting = ({navigation}) => {
 
                 <Overlay overlayStyle={[{ backgroundColor: '#F6F6F6', flex: 1, width: windowWidth,margin: 0, padding: 0}]} isVisible={visibleTime} onBackdropPress={() => setVisibleTime({ visibleTime: !visibleTime })}>
                     <ScrollView>
-                        <View style={[{backgroundColor: '#DFE0E7', }]}>
+                        <View style={[{backgroundColor: '#DFE0E7',paddingHorizontal:10}]}>
                             <View >
                                 <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => { setVisibleTime(false) }}  >
                                     <Icon name="arrowleft" size={25} color="#464A85" />

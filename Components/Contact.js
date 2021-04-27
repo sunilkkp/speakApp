@@ -46,7 +46,7 @@ const Contact = ({navigation}) => {
                   {/*  */}
                   <View style={{ position:'absolute', top:windowHeight/3.1, width:windowWidth, paddingHorizontal:20}}>
 
-                       <View style={[stylesMain.arrowBtn1,{marginTop:0,borderRadius:20,backgroundColor: '#F6F6F6',}]} >
+                       <View style={[stylesMain.arrowBtn1,{marginTop:0,borderRadius:20,borderColor:'transparent'}]} >
                                 <View style={[stylesMain.contacthalfcircle,{ width : windowWidth/3, height:windowWidth/5,right:windowWidth/3.9, top:-windowWidth/5.2 }]}>
                                 <View style={{alignItems:'center', flexDirection:'column', flex:1,justifyContent:'flex-end'}}>
                                 <Image source={require('../assets/bluelogo.png')} />
@@ -67,7 +67,9 @@ const Contact = ({navigation}) => {
                                     <Fontisto style={[stylesMain.contactIcon]}  name="email" size={30} color="#474B85"/>
                                     <View>
                                         <Text style={[stylesMain.contactsubheading]}>Email</Text>
-                                        <Text style={[stylesMain.contactheading]}>hello@speakpodcasting.com</Text>
+                                        <View style={{flexDirection:'row'}}>
+                                        <Text style={[stylesMain.contactheading,{flexShrink:1}]}>hello@speakpodcasting.com</Text>
+                                        </View>
                                     </View>
                                     </View>
                                 </View>

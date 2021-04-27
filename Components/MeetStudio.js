@@ -15,7 +15,7 @@ const MeetStudio = ({ navigation }) => {
                     </Text>
                 </View>
                 <View style={stylesMain.meetButton}>
-                    <TouchableOpacity onPress={() => navigation.navigate('StudioTour')}>
+                    <TouchableOpacity onPress={() => navigation.navigate('TabNavigation')}>
                         <Text style={[stylesMain.bottmButn, { color: "#F6F6F6" }]}>Book 30min Studio Tour</Text>
                     </TouchableOpacity>
                 </View>

@@ -28,7 +28,7 @@ const ProfileDetails = ({ navigation }) => {
                                 <Image source={require('../assets/MaskGroup.png')} />
                             </View>
                         </View>
-                        <View style={{ marginTop: 15 }}>
+                        <View style={{ marginTop: 10 }}>
                             <Text style={stylesMain.cardTextBottom}>Creator Package</Text>
                         </View>
                         <View>
@@ -39,7 +39,7 @@ const ProfileDetails = ({ navigation }) => {
                         </View>
                     </ImageBackground>
                 </View>
-                <View style={{ marginTop: 50, width: 210, marginLeft: 10, marginBottom:15 }}>
+                <View style={{ marginTop: 40, width: 210, marginLeft: 10, marginBottom:15}}>
                     <View>
                         <Text style={stylesMain.featureBoxStyle}>Features :</Text>
                     </View>

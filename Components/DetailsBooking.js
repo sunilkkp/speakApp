@@ -7,9 +7,45 @@ import MatIcon from 'react-native-vector-icons/MaterialIcons';
 import useDate from '../hooks/useDate';
 import Animated from 'react-native-reanimated';
 import BottomSheet from 'reanimated-bottom-sheet';
+import AppIntroSlider from 'react-native-app-intro-slider';
 const testIDs = require('../testIDs');
-
-
+// 
+const slides = [
+    {
+      key: 1,
+      title: '11:00am - 12:00pm',
+    },
+    {
+      key: 2,
+      title: '12:00am - 01:00pm',
+    },
+    {
+      key: 3,
+      title: '01:00pm - 02:00pm',
+    }
+  ];
+     // 
+     const RenderItem = ({ item }) => {
+        // let ScreenHeight = Dimensions.get("window").height;
+        return (
+         <View >
+        <Text style={{alignSelf:'center',color: "#444780", fontSize: 14}}>{item.title}</Text>
+      </View>
+        );
+      };
+    // 
+    const _renderSkipButton = () => {
+        return (
+          <TouchableOpacity onPress={onSkip}>
+            <View style={[stylesMain.buttonCircle, {backgroundColor:"red"}]}>
+              <Text style={{ color: "#fff"}}>Skip</Text>
+              <Icon style={{ marginTop: 2 }} name="right" color="rgba(255, 255, 255, .9)" size={18} />
+            </View>
+          </TouchableOpacity>
+    
+        );
+      };
+// 
 const renderHeader = () => (
     <View style={{ backgroundColor: "#DBEF1C", borderTopLeftRadius: 40, borderTopRightRadius: 40 }}>
         <View style={{ padding: 20, paddingBottom: 10 }}>
@@ -51,6 +87,7 @@ const theme = {
 }
 
 const DetailsBooking = ({ navigation }) => {
+ 
     const windowWidth = Dimensions.get('window').width;
     const { currentdate } = useDate();
     const sheetRef = React.createRef();
@@ -92,8 +129,9 @@ const DetailsBooking = ({ navigation }) => {
         </View>
     );
     return (
-        <ScrollView style={{ backgroundColor: "#fff" }}>
+       
             <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
+                 <ScrollView style={{ backgroundColor: "#fff" }}>
                 <BottomSheet
                     ref={sheetRef}
                     snapPoints={[600, 0]}
@@ -105,9 +143,9 @@ const DetailsBooking = ({ navigation }) => {
                     enabledGestureInteraction={true}
                     enabledInnerScrolling={true}
                 />
-                <View style={stylesMain.container}>
+                <View style={[stylesMain.container,{flexDirection:'column', justifyContent:'flex-start'}]}>
                     <ImageBackground style={{ width: windowWidth }} source={require('../assets/Rectan19.png')}>
-                        <View style={{ justifyContent: "flex-start", padding: 30, marginTop: 10 }}>
+                        <View style={{ justifyContent: "flex-start", padding: 20}}>
                             <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => navigation.goBack()}>
                                 <Icon name="arrowleft" style={{ fontFamily: "Montserrat-Bold", fontWeight: "bold" }} size={25} color="#464A85" />
                             </TouchableOpacity>
@@ -155,13 +193,22 @@ const DetailsBooking = ({ navigation }) => {
                         <View style={{ paddingHorizontal: 25 }}>
                             <Text style={[stylesMain.featureBoxStyle, { fontSize: 12 }]}>Choose the time</Text>
                         </View>
-                        <View style={{ flexDirection: "row", justifyContent: "space-between", paddingHorizontal: 20, marginTop: 20 }}>
+                        <View style={{ flexDirection: "row",justifyContent: "space-between", paddingHorizontal: 20, marginTop: 20 }}>
                             <TouchableOpacity>
                                 <MatIcon name="keyboard-arrow-left" size={25} color="#444780" />
                             </TouchableOpacity>
-                            <View>
+                            <AppIntroSlider
+                            data={slides}
+                            renderItem={RenderItem}
+                            // onDone={onDone}
+                            dotStyle={{ backgroundColor: "#fff" ,display:'none'}}
+                            showSkipButton={false}
+                            showNextButton={false}
+                            // renderSkipButton={_renderSkipButton}
+                            />
+                            {/* <View>
                                 <Text style={[stylesMain.actionTextMain, { color: "#444780", fontSize: 14 }]}>11:00am - 12:00pm</Text>
-                            </View>
+                            </View> */}
                             <TouchableOpacity>
                                 <MatIcon name="keyboard-arrow-right" size={25} color="#444780" />
                             </TouchableOpacity>
@@ -189,8 +236,9 @@ const DetailsBooking = ({ navigation }) => {
                         </View>
                     </View>
                 </View>
+                </ScrollView>
             </SafeAreaView>
-        </ScrollView>
+        
     )
 }
 

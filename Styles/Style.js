@@ -206,11 +206,10 @@ export const stylesMain = StyleSheet.create({
         borderWidth: 4,
         borderRadius: 36,
         borderColor: "#464A85",
-        padding: 20,
+        padding: 10,
         backgroundColor: '#464A85',
         flexDirection: 'column',
         justifyContent: 'space-between',
-        width: 140,
     },
     subHeading1: {
         fontFamily: 'Montserrat-Bold',
@@ -304,8 +303,17 @@ export const stylesMain = StyleSheet.create({
         borderWidth: 2,
         padding: 10,
         borderRadius: 36,
-        borderColor: '#9EA0BD',
+        backgroundColor: '#F6F6F6',
         position: "relative",
+        shadowColor: "#000",
+        shadowOffset: {
+            width: 0,
+            height: 12,
+        },
+        shadowOpacity: 0.58,
+        shadowRadius: 16.00,
+        
+        elevation: 24,
     },
     container__arrow: {
         height: 16,
@@ -617,6 +625,7 @@ export const stylesMain = StyleSheet.create({
         borderTopLeftRadius:180,
         borderTopRightRadius:180, 
         backgroundColor:'#F6F6F6', 
+        
     },
     contactIcon:{
         marginRight:15, 

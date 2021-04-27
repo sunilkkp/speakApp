@@ -10,24 +10,24 @@ const ShopPage = ({ navigation }) => {
     return (
         <ScrollView>
             <SafeAreaView style={[stylesMain.mainContent]} >
-                <View style={[stylesMain.mainContnet1]}>
+                <View style={[{paddingHorizontal: 20}]}>
                     <View style={{ flex: 0.2 }}>
                         <Text style={[stylesMain.heading1]}>Shop </Text>
                     </View>
 
                     <View style={{ flex: 0.55, flexDirection: 'row', justifyContent: 'space-between', marginTop: 50 }}>
-                        <TouchableOpacity style={[stylesMain.touchCard1]} onPress={goNextButton}>
+                        <TouchableOpacity style={[stylesMain.touchCard1,{width:windowWidth/2.5, paddingTop:25}]} onPress={goNextButton}>
                             <Text style={[stylesMain.subHeading1]}>Creator  Packages</Text>
                             <View style={{ alignItems: "flex-end", paddingTop:30 }}>
                                 <Image source={require('../assets/MaskGroup.png')} />
                             </View>
                         </TouchableOpacity>
-                        <TouchableOpacity style={[stylesMain.touchCard1, { backgroundColor: "#fff" }]}>
-                            <Text style={[stylesMain.subHeading1, { width: 80, color: '#464A85' }]}>Studio Tour</Text>
+                        <TouchableOpacity style={[stylesMain.touchCard1, { width:windowWidth/2.5,backgroundColor: "#fff",paddingTop:25 }]} onPress={()=>{navigation.navigate('StudioTour')}}>
+                            <Text style={[stylesMain.subHeading1, { width: 60, color: '#464A85' }]}>Studio Tour</Text>
                             <View style={{ alignItems: "flex-end" }}>
                                 <Image source={require('../assets/MaskMap.png')} />
                             </View>
-                            <Image style={{ position: "absolute", top: 1, right: 0 }} source={require('../assets/Group58.png')} />
+                            <Image style={{ position: "absolute", top: 0, right: 0 }} source={require('../assets/Group58.png')} />
                         </TouchableOpacity>
                     </View>
 

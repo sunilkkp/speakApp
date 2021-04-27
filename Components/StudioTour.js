@@ -54,8 +54,14 @@ const StudioTour = ({ navigation }) => {
 
 
     return (
-        <ScrollView style={{ backgroundColor: "#fff" }}>
-            <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
+      
+            <SafeAreaView style={[
+            {
+                flex: 1,
+                backgroundColor: "#fff",
+                justifyContent: 'center',
+                alignItems: "center",
+            } ]} >
                 <BottomSheet
                     ref={sheetRef}
                     snapPoints={[570, 0]}
@@ -67,9 +73,14 @@ const StudioTour = ({ navigation }) => {
                     enabledGestureInteraction={true}
                     enabledInnerScrolling={true}
                 />
-                <View style={stylesMain.container}>
-                    <ImageBackground style={[stylesMain.backImage, { width: windowWidth }]} source={require('../assets/Rectan19.png')}>
-                        <View style={stylesMain.detailsMain}>
+                  <ScrollView style={{ backgroundColor: "#fff" }}>
+                <View style={{flexDirection:'column', justifyContent:'flex-start',height:windowHeight}}>
+               
+                <View style={[stylesMain.container]}>
+                    <ImageBackground style={[stylesMain.backImage, { width: windowWidth, flexDirection:'column', justifyContent:'flex-start'}]} 
+                    source={require('../assets/Rectan19.png')}
+                    >
+                        <View style={[stylesMain.detailsMain,{paddingTop:20}]}>
                             <View style={{ flex: 0.4 }}>
                                 <TouchableOpacity style={{ alignItems: 'flex-start' }} onPress={() => navigation.goBack()}>
                                     <Icon name="arrowleft" size={25} color="#464A85" />
@@ -79,10 +90,10 @@ const StudioTour = ({ navigation }) => {
                                 <Text style={[stylesMain.headerText, { alignItems: 'center' }]}>Details</Text>
                             </View>
                         </View>
-                        <View style={[stylesMain.detailCard, { marginTop: 30 }]}>
+                        <View style={[stylesMain.detailCard, { marginTop: 40 }]}>
                             <Image source={require('../assets/locationIcon.png')} />
                         </View>
-                        <View style={[stylesMain.cardBorder, { bottom: 230 }]}>
+                        <View style={[stylesMain.cardBorder, { bottom: windowHeight/2.1, borderColor:'#DDDDDD'}]}>
                             <Text></Text>
                         </View>
                         <View style={{ marginTop: 15 }}>
@@ -94,7 +105,7 @@ const StudioTour = ({ navigation }) => {
                         <View>
                             <Text style={stylesMain.cardTextBaisic}>FREE</Text>
                         </View>
-                        <View style={{ marginTop: 40 }}>
+                        <View style={{ marginTop: 30,marginBottom:20 }}>
                             <Text style={stylesMain.TourText}> Book for FREE a 30min Studio Tour to meet our
                             space and all that we have to
                             offer to you and your podcast!
@@ -102,15 +113,20 @@ const StudioTour = ({ navigation }) => {
                         </View>
                     </ImageBackground>
                 </View>
-                <View style={{ width: "75%", marginBottom: 20 }}>
+
+                <View style={{justifyContent:'center', flexDirection:'row', paddingTop:50}}> 
+                <View style={{ width: "75%", marginBottom: windowHeight/13 }}>
                     <View style={stylesMain.bottonLogin}>
                         <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>
                             <Text style={stylesMain.bottmButn}> Purchase</Text>
                         </TouchableOpacity>
                     </View>
                 </View>
+                </View>
+                </View>
+                </ScrollView>
             </SafeAreaView>
-        </ScrollView>
+      
     )
 }
 export default StudioTour

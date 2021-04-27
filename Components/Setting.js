@@ -13,23 +13,23 @@ const Setting = ({navigation}) => {
                 </View>
                 <TouchableOpacity  style={[stylesMain.settingboxStyle,{width:windowWidth/1.14, marginBottom:20}]}>
                     <Text style={[stylesMain.subHeading3, {textAlignVertical:'center'}]}>Review</Text>
-                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={30} />
+                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={25} />
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => navigation.navigate('Contact')} style={[stylesMain.settingboxStyle,{width:windowWidth/1.14, marginBottom:20}]}>
                     <Text style={[stylesMain.subHeading3, {textAlignVertical:'center'}]}>Contact</Text>
-                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={30} />
+                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={25} />
                 </TouchableOpacity>
                 <TouchableOpacity style={[stylesMain.settingboxStyle,{width:windowWidth/1.14, marginBottom:20}]}>
                     <Text style={[stylesMain.subHeading3, {textAlignVertical:'center'}]}>Notifications</Text>
-                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={30} />
+                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={25} />
                 </TouchableOpacity>
                 <TouchableOpacity onPress={() => navigation.navigate('SettingSetting')} style={[stylesMain.settingboxStyle,{width:windowWidth/1.14, marginBottom:20}]}>
                     <Text style={[stylesMain.subHeading3, {textAlignVertical:'center'}]}>Setting</Text>
-                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={30} />
+                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={25} />
                 </TouchableOpacity>
                 <TouchableOpacity style={[stylesMain.settingboxStyle,{width:windowWidth/1.14, marginBottom:20}]}>
                     <Text style={[stylesMain.subHeading3, {textAlignVertical:'center'}]}>Log out</Text>
-                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={30} />
+                    <FontAwesome5 style={{textAlignVertical:'center'}} name="arrow-right" color={'#A8AAC2'} size={25} />
                 </TouchableOpacity>
              </ScrollView>
           </SafeAreaView>
