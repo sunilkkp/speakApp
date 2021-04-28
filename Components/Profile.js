@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { SafeAreaView, ImageBackground, View, Text, Image, TouchableOpacity, TextInput, ScrollView, Dimensions } from 'react-native';
+import {widthPercentageToDP as wp, heightPercentageToDP as hp} from 'react-native-responsive-screen';
 import { stylesMain } from '../Styles/Style';
 import AntDesign from 'react-native-vector-icons/AntDesign';
 import { Input, Overlay } from 'react-native-elements';
@@ -83,7 +84,7 @@ const Profile = ({ navigation }) => {
                     </View>
 
 
-                    <Overlay overlayStyle={[stylesMain.overlayStyle, { backgroundColor: '#464A85' }]} isVisible={visible} onBackdropPress={() => setVisible({ visible: !visible })}>
+                    <Overlay overlayStyle={[stylesMain.overlayStyle, { backgroundColor: '#464A85'}]} isVisible={visible} onBackdropPress={() => setVisible({ visible: !visible })}>
                         <View style={{ paddingHorizontal: 15, }}>
                             <View style={{ flexDirection: 'row', justifyContent: 'space-between' }}>
                                 <Text style={[stylesMain.subHeading3, { color: '#F6F6F6' }]}>1 Hour Studio Time</Text>
@@ -107,7 +108,7 @@ const Profile = ({ navigation }) => {
                                     <Text style={[stylesMain.creditbtn1]}>Edit schedule</Text>
                                 </TouchableOpacity >
 
-                                <TouchableOpacity onPress={() => { setVisible(false) }} style={[stylesMain.popschedule, { borderColor: '#EB5555', paddingHorizontal: 35 }]}>
+                                <TouchableOpacity onPress={() => { setVisible(false) }} style={[stylesMain.popschedule, { borderColor: '#EB5555' }]}>
                                     <Text style={[stylesMain.creditbtn1, { color: '#EB5555' }]}>Cencel</Text>
                                 </TouchableOpacity >
                             </View>
@@ -127,7 +128,7 @@ const Profile = ({ navigation }) => {
                                 <Text style={stylesMain.cardBody}>0000 0000 0000 0000</Text>
                             </View>
                         </View>
-                        <View style={{ paddingHorizontal: 15, padding: 15 }}>
+                        <View style={{ paddingHorizontal: 15,}}>
                             <View style={{flexDirection:"row", justifyContent:"space-between"}}>
                                 <Text style={[stylesMain.totalText, { color: "#979797", fontSize: 14 }]}>Name</Text>
                                 <Text style={[stylesMain.cardBody, {fontSize:13}]}>LOREM IPSUM D S AMET</Text>

@@ -1,5 +1,6 @@
 import React from 'react';
-import { SafeAreaView, View, Text, Image, TouchableOpacity, ScrollView } from 'react-native';
+import { SafeAreaView, View, Text, Image, TouchableOpacity, ScrollView, Platform} from 'react-native';
+import {widthPercentageToDP as wp, heightPercentageToDP as hp} from 'react-native-responsive-screen';
 import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 import MatIcon from 'react-native-vector-icons/MaterialIcons';
@@ -11,7 +12,7 @@ const CreateAccount = ({ navigation }) => {
     }
     return (
         <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85" }]} >
-            <View style={{ marginBottom: 70 }}>
+            <View style={{ marginBottom: 60, marginTop:20}}>
                 <Image source={require('../assets/logo.png')} />
             </View>
             <View style={{ marginBottom: 25 }}>
@@ -28,7 +29,7 @@ const CreateAccount = ({ navigation }) => {
                     <Text style={stylesMain.buttonText}>Continue with email</Text>
                 </TouchableOpacity>
             </View>
-            <View style={stylesMain.yellowButtton2}>
+            <View style={[Platform.OS === 'android' ?{display:'none'}:stylesMain.yellowButtton2]}>
                 <Icon name="apple1" style={{ marginRight: 5 }} size={18} color="#F6F6F6" />
                 <TouchableOpacity>
                     <Text style={[stylesMain.buttonText, { color: "#F6F6F6" }]}>Continue with Apple</Text>

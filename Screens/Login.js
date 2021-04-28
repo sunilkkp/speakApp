@@ -36,7 +36,7 @@ const Login = ({ navigation }) => {
                         <CheckBox disabled={false} value={toggleCheckBox} onValueChange={(newValue) => setToggleCheckBox(newValue)} tintColors='#9395B6' />
                         <Text style={stylesMain.boxTitle}>Remember me</Text>
                     </View>
-                    <View style={stylesMain.bottonLogin}>
+                    <View style={[stylesMain.bottonLogin,{marginBottom:15}]}>
                         <TouchableOpacity onPress={() => navigation.navigate('MeetStudio')}>
                             <Text style={stylesMain.bottmButn}>Log in</Text>
                         </TouchableOpacity>

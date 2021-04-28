@@ -215,14 +215,14 @@ const DetailsBooking = ({ navigation }) => {
                         </View>
                         <View style={{ paddingHorizontal: 25, marginTop: 20 }}>
                             <Text style={[stylesMain.featureBoxStyle, { fontSize: 12 }]}>Choose your location</Text>
-                            <View style={{ marginTop: 10, flexDirection: "row", justifyContent: "space-between" }}>
-                                <TouchableOpacity style={stylesMain.calendarButton}>
+                            <View style={{ marginTop: 10, flexDirection: "row",flexWrap:'wrap', justifyContent:'space-between' }}>
+                                <TouchableOpacity style={[stylesMain.calendarButton,{marginTop:4}]}>
                                     <Text style={[stylesMain.accountTitle, { fontSize: 11 }]}>Spokane Washington</Text>
                                 </TouchableOpacity>
-                                <TouchableOpacity style={[stylesMain.calendarButton1]}>
+                                <TouchableOpacity style={[stylesMain.calendarButton1,{marginLeft:4,marginRight:4,marginTop:4}]}>
                                     <Text style={[stylesMain.accountTitle, { fontSize: 11, color: "#464A85" }]}>Boise</Text>
                                 </TouchableOpacity>
-                                <TouchableOpacity style={[stylesMain.calendarButton1]}>
+                                <TouchableOpacity style={[stylesMain.calendarButton1,{marginTop:4}]}>
                                     <Text style={[stylesMain.accountTitle, { fontSize: 11, color: "#464A85" }]}>Coeur d’Alene</Text>
                                 </TouchableOpacity>
                             </View>

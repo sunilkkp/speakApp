@@ -1,7 +1,7 @@
 import { transform } from '@babel/core';
 import { StyleSheet } from 'react-native';
 import { red100 } from 'react-native-paper/lib/typescript/styles/colors';
-
+import {widthPercentageToDP as wp, heightPercentageToDP as hp} from 'react-native-responsive-screen';
 export const stylesMain = StyleSheet.create({
     container: {
         flex: 1,
@@ -67,7 +67,7 @@ export const stylesMain = StyleSheet.create({
     accountTitle: {
         color: "#fff",
         fontFamily: 'Montserrat-Bold',
-        fontSize: 24
+        fontSize: 24,
     },
     bottomText: {
         color: "#fff",
@@ -213,7 +213,7 @@ export const stylesMain = StyleSheet.create({
     },
     subHeading1: {
         fontFamily: 'Montserrat-Bold',
-        fontSize: 17,
+        fontSize: 16,
         color: '#F6F6F6',
     },
     subHeading2: {
@@ -373,7 +373,7 @@ export const stylesMain = StyleSheet.create({
     },
     overlayStyle: {
         width: '90%',
-        paddingHorizontal: 15,
+        paddingHorizontal:8,
         paddingVertical: 20,
         shadowColor: "#000",
         shadowOffset: {
@@ -603,10 +603,16 @@ export const stylesMain = StyleSheet.create({
 
         elevation: 3,
     },
+    subboxTxtlabel: {
+        color: '#7B7EA7',
+        fontFamily: "Montserrat-Medium",
+        fontSize: 14,
+    },
     subboxTxt: {
         color: '#7B7EA7',
         fontFamily: "Montserrat-Medium",
         fontSize: 14,
+        width:160
     },
     subboxTouch: {
         flexDirection: 'row',

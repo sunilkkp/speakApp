@@ -68,7 +68,7 @@ const Contact = ({navigation}) => {
                                     <View>
                                         <Text style={[stylesMain.contactsubheading]}>Email</Text>
                                         <View style={{flexDirection:'row'}}>
-                                        <Text style={[stylesMain.contactheading,{flexShrink:1}]}>hello@speakpodcasting.com</Text>
+                                        <Text style={[stylesMain.contactheading,{flexShrink:1, width:windowWidth/1.6}]}>hello@speakpodcasting.com</Text>
                                         </View>
                                     </View>
                                     </View>

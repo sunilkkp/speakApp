@@ -22,7 +22,7 @@ const StudioTour = ({ navigation }) => {
     const windowHeight = Dimensions.get('window').height;
 
     const renderInner = () => (
-        <View style={{ backgroundColor: "#F6F6F6", height: 570 }}>
+        <View style={{ backgroundColor: "#F6F6F6"}}>
             <View style={{ padding: 20, marginTop: 15 }}>
                 <Text style={stylesMain.actionTitle}>Category</Text>
                 <Text style={stylesMain.actionTextMain}>Basic Membership</Text>
@@ -62,9 +62,11 @@ const StudioTour = ({ navigation }) => {
                 justifyContent: 'center',
                 alignItems: "center",
             } ]} >
+                
+                <ScrollView style={{ backgroundColor: "#fff" }}>
                 <BottomSheet
                     ref={sheetRef}
-                    snapPoints={[570, 0]}
+                    snapPoints={[500, 0]}
                     borderRadius={10}
                     initialSnap={1}
                     callbackNode={fall}
@@ -73,10 +75,9 @@ const StudioTour = ({ navigation }) => {
                     enabledGestureInteraction={true}
                     enabledInnerScrolling={true}
                 />
-                  <ScrollView style={{ backgroundColor: "#fff" }}>
-                <View style={{flexDirection:'column', justifyContent:'flex-start',height:windowHeight}}>
+                <View style={{flexDirection:'column', justifyContent:'flex-start'}}>
                
-                <View style={[stylesMain.container]}>
+                <View style={[stylesMain.container,{flex:0.8}]}>
                     <ImageBackground style={[stylesMain.backImage, { width: windowWidth, flexDirection:'column', justifyContent:'flex-start'}]} 
                     source={require('../assets/Rectan19.png')}
                     >
@@ -93,7 +94,7 @@ const StudioTour = ({ navigation }) => {
                         <View style={[stylesMain.detailCard, { marginTop: 40 }]}>
                             <Image source={require('../assets/locationIcon.png')} />
                         </View>
-                        <View style={[stylesMain.cardBorder, { bottom: windowHeight/2.1, borderColor:'#DDDDDD'}]}>
+                        <View style={[stylesMain.cardBorder, { top: 220,borderTopWidth:1,borderBottomWidth:0, borderColor:'#DDDDDD'}]}>
                             <Text></Text>
                         </View>
                         <View style={{ marginTop: 15 }}>
@@ -114,7 +115,7 @@ const StudioTour = ({ navigation }) => {
                     </ImageBackground>
                 </View>
 
-                <View style={{justifyContent:'center', flexDirection:'row', paddingTop:50}}> 
+                <View style={{justifyContent:'center', flexDirection:'row',marginTop:70}}> 
                 <View style={{ width: "75%", marginBottom: windowHeight/13 }}>
                     <View style={stylesMain.bottonLogin}>
                         <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>

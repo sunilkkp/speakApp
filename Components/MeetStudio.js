@@ -8,7 +8,7 @@ const MeetStudio = ({ navigation }) => {
         <SafeAreaView style={[stylesMain.container]} >
             <ImageBackground style={[stylesMain.backImage, { width: windowWidth }]} source={require('../assets/rectangle.png')}>
                 <Text style={stylesMain.meetText}>Meet our studio</Text>
-                <View style={{ marginTop: 20, width: "65%" }}>
+                <View style={{ marginTop: 15, width: "65%" }}>
                     <Text style={stylesMain.bookText}>
                         Book for FREE a 30min Studio Tour to meet our space and all
                         that we have to offer to you and your podcast!

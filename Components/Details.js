@@ -23,7 +23,7 @@ const Details = ({ navigation }) => {
     const windowHeight = Dimensions.get('window').height;
 
     const renderInner = () => (
-        <View style={{ backgroundColor: "#F6F6F6", height: 600 }}>
+        <View style={{ backgroundColor: "#F6F6F6"}}>
             <View style={{ padding: 20, marginTop: 15 }}>
                 <Text style={stylesMain.actionTitle}>Category</Text>
                 <Text style={stylesMain.actionTextMain}>Basic Membership</Text>
@@ -54,11 +54,12 @@ const Details = ({ navigation }) => {
     );
 
     return (
-        <ScrollView style={{ backgroundColor: "#fff" }}>
+       
             <SafeAreaView style={[stylesMain.container, {height: windowHeight}]} >
+                 <ScrollView style={{ backgroundColor: "#fff" }}>
                 <BottomSheet
                     ref={sheetRef}
-                    snapPoints={[600, 0]}
+                    snapPoints={[500, 0]}
                     borderRadius={10}
                     initialSnap={1}
                     callbackNode={fall}
@@ -67,8 +68,9 @@ const Details = ({ navigation }) => {
                     enabledGestureInteraction={true}
                     enabledInnerScrolling={true}
                 />
-            <View style={{flexDirection:'column', justifyContent:'flex-start', height:windowHeight}}>
-                <View style={[stylesMain.container]}>
+            <View style={{flexDirection:'column',justifyContent:'flex-start',flex:1}}>
+                <View style={[stylesMain.container,{flex:0.8}]}>
+                    
                     <ImageBackground style={[stylesMain.backImage, { width: windowWidth, flexDirection:'column', justifyContent:'flex-start'}]} 
                     source={require('../assets/Rectan19.png')}
                     >
@@ -82,13 +84,15 @@ const Details = ({ navigation }) => {
                                 <Text style={[stylesMain.headerText, { alignItems: 'center' }]}>Details</Text>
                             </View>
                         </View>
-                        <View style={stylesMain.detailCard}>
+                        <View style={[stylesMain.detailCard,{position:'relative'}]}>
                             <Image source={require('../assets/MaskGroup.png')} />
+                      
                         </View>
-                        <View style={[stylesMain.cardBorder, { bottom: windowHeight/1.9, borderColor:'#DDDDDD'}]}>
+                        <View style={[stylesMain.cardBorder, { top:240,borderBottomWidth:0,borderTopWidth:1, borderColor:'#DDDDDD'}]}>
                             <Text></Text>
                         </View>
-                        <View style={{ marginTop: 15 }}>
+                      
+                        <View style={{ marginTop: 30 }}>
                             <Text style={stylesMain.cardTextBottom}>Creator Package</Text>
                         </View>
                         <View>
@@ -100,7 +104,7 @@ const Details = ({ navigation }) => {
                         <View style={{ marginTop: 5 }}>
                             <Text style={stylesMain.cardTextBaisic}> $100</Text>
                         </View>
-                        <View style={{ width: 210, marginLeft: 10,marginTop: 25  }}>
+                        <View style={{ width: 210, marginLeft: 10,marginTop: 60  }}>
                     <View>
                         <Text style={stylesMain.featureBoxStyle}>Features</Text>
                     </View>
@@ -115,7 +119,7 @@ const Details = ({ navigation }) => {
                     </ImageBackground>
                 </View>
   
-                <View style={{flexDirection:'row', justifyContent:'center'}}>
+                <View style={{flexDirection:'row', justifyContent:'center', marginTop:80}}>
                 <View style={{ width: "75%", marginBottom: windowHeight/15 }}>
                     <View style={stylesMain.bottonLogin}>
                         <TouchableOpacity onPress={() => sheetRef.current.snapTo(0)}>
@@ -126,8 +130,9 @@ const Details = ({ navigation }) => {
                 </View>
              
                 </View>
-            </SafeAreaView>
+                
         </ScrollView>
+            </SafeAreaView>
 
     )
 }

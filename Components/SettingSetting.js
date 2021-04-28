@@ -124,7 +124,7 @@ const SettingSetting = ({navigation}) => {
                         </View>
                         <View style={[stylesMain.subboxTouch]}>
                             <Text style={[stylesMain.subboxTxt]}>Version</Text>
-                            <Text style={[stylesMain.subboxTxt]}>5.101.0 (v5.101.0)</Text>
+                            <Text style={[stylesMain.subboxTxtlabel]}>5.101.0 (v5.101.0)</Text>
                         </View>
                     </View>
                 </View>
@@ -135,15 +135,15 @@ const SettingSetting = ({navigation}) => {
                     <TouchableOpacity onPress={() => { changeModalVisibilityTime(true) }} style={[stylesMain.subboxTouch]}>   
                             <Text style={[stylesMain.subboxTxt]}>Calendar Reminder</Text>
                             <View style={{ flexDirection: 'row' }}>
-                                <Text style={[stylesMain.subboxTxt]}>{chooseTime}</Text>
-                                <Icon style={{ paddingTop: 2 }} name="right" size={18} color="#464A85" />
+                                <Text style={[stylesMain.subboxTxtlabel]}>{chooseTime}</Text>
+                                <Icon style={{ paddingTop: 0.1 }} name="right" size={18} color="#464A85" />
                         </View>
                     </TouchableOpacity>
                         <TouchableOpacity onPress={() => { changeModalVisibility(true) }} style={[stylesMain.subboxTouch]}>
                             <Text style={[stylesMain.subboxTxt]}>Language</Text>
                             <View style={{ flexDirection: 'row' }}>
-                                <Text style={[stylesMain.subboxTxt]}>{chooseLang}</Text>
-                                <Icon style={{ paddingTop: 2 }} name="right" size={18} color="#464A85" />
+                                <Text style={[stylesMain.subboxTxtlabel]}>{chooseLang}</Text>
+                                <Icon style={{ paddingTop: 0.1 }} name="right" size={18} color="#464A85" />
                             </View>
                         </TouchableOpacity>
 
