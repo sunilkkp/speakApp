@@ -8,44 +8,29 @@
 
 /* Begin PBXBuildFile section */
 		00E356F31AD99517003FC87E /* speakTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* speakTests.m */; };
+		0AE32A9E35A644CEA242A60F /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46802C73F9B24FFCAFCBDF3F /* Montserrat-Italic.ttf */; };
+		0B93E888E213E9F00CD4804D /* libPods-speak.a in Frameworks */ = {isa = PBXBuildFile; fileRef = E0E006E56B088ED6A1CF6400 /* libPods-speak.a */; };
+		10BA0B45602641BDA395CBE8 /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF17A7777DDF4C62863692C5 /* Montserrat-Regular.ttf */; };
 		13B07FBC1A68108700A75B9A /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.m */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
-		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		A272DD2D174845BF8F2DE8EB /* AntDesign.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E9A0FE43B28246BEA7D06A1C /* AntDesign.ttf */; };
-		B2E9D475F87A4612AAE39841 /* Entypo.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 094F6835F153451C916DF212 /* Entypo.ttf */; };
-		1EBA4B8805A446929F81AFE0 /* EvilIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CDE95713970642B38F45AA49 /* EvilIcons.ttf */; };
-		7C4122B1AA8A481D85602508 /* Feather.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1C97EC85E320479A88BF92BB /* Feather.ttf */; };
-		B12378E7FFF64B7BA7111A3F /* FontAwesome.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1E527470C38E42A2AD959188 /* FontAwesome.ttf */; };
-		6159385E06DE4A27BFEBB3D0 /* FontAwesome5_Brands.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 16F96A0BC9684C5BB84632A6 /* FontAwesome5_Brands.ttf */; };
-		58EA8F52A5C14BA7AA9E3532 /* FontAwesome5_Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CAD68203DDCF4CD1A6DF702F /* FontAwesome5_Regular.ttf */; };
-		46B9D585CD6446AC8519FE9E /* FontAwesome5_Solid.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5F1BDD5288C6463D80B1BC93 /* FontAwesome5_Solid.ttf */; };
-		D0664FFF428D42E19909CBC0 /* Fontisto.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 97921724272C41E3BEC693A8 /* Fontisto.ttf */; };
-		8752E07168BC4FB39185B8F8 /* Foundation.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 07BBDB38EC5740C8A4AC8A35 /* Foundation.ttf */; };
-		EE4F35B5ADB24F3D9B92719B /* Ionicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 8E97EA2BBC9D4F4BBAFC49A6 /* Ionicons.ttf */; };
-		F101450762C6417191C6B7A2 /* MaterialCommunityIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6976F45041084D54885F3C52 /* MaterialCommunityIcons.ttf */; };
-		939DC7C0D9CA4D38BFF5E565 /* MaterialIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1BD7D357BE924E3D99397C61 /* MaterialIcons.ttf */; };
-		844CA323CF7948C18DC20EC2 /* Octicons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 762BC9FB12A34050AC9B5621 /* Octicons.ttf */; };
-		1B35F8B1D0FA4E11888DE550 /* SimpleLineIcons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 391D23C3F1974B8FBCD311F6 /* SimpleLineIcons.ttf */; };
-		9D69EE96B5F34CF8B953536D /* Zocial.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B437127FD68A4886AEA1F716 /* Zocial.ttf */; };
-		BB9C857635CC40FB94BA89F1 /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0D7FDDB19D7F44C9B69E82F1 /* Montserrat-Black.ttf */; };
+		13C0FB62D9904440B2A4B074 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CDEE8278A99D41E28F06A873 /* Montserrat-SemiBold.ttf */; };
+		38927D17E8B646E0A0561F55 /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DD0FCF73D7C541F5AAC83818 /* Montserrat-ExtraBoldItalic.ttf */; };
 		394CCE3987014F2B9DA1B14D /* Montserrat-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 00ACAC3C902548EF90B6AACD /* Montserrat-BlackItalic.ttf */; };
 		6BA3FA0E78B0420EB507B0C0 /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = B15C63CC2252443AA41C2D1C /* Montserrat-Bold.ttf */; };
-		9E1C9BDFBE3B4B43999142BB /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4BAF957C690545D0A593AE44 /* Montserrat-BoldItalic.ttf */; };
-		CC0AC81874E242CB841FDCE3 /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D16F38931AB40C082E68A88 /* Montserrat-ExtraBold.ttf */; };
-		38927D17E8B646E0A0561F55 /* Montserrat-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DD0FCF73D7C541F5AAC83818 /* Montserrat-ExtraBoldItalic.ttf */; };
-		EC1E8D58DB1F40F99B110456 /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3A29C5AD4FB42329DD2A2C0 /* Montserrat-ExtraLight.ttf */; };
-		7C666A2E6E284FE49E66617A /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F855B4B8A4844C1A84CDD773 /* Montserrat-ExtraLightItalic.ttf */; };
-		0AE32A9E35A644CEA242A60F /* Montserrat-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 46802C73F9B24FFCAFCBDF3F /* Montserrat-Italic.ttf */; };
-		AB8C2D42B97E4AB7BABC4C9A /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 793356A280D94179B7327D0A /* Montserrat-Light.ttf */; };
-		B0F6A5913F1440BBBE727E98 /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DB15E0BFC7274FE6896E383A /* Montserrat-LightItalic.ttf */; };
-		9A9028B08F6146F1BADE9C51 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3E36A0353EDF41C29E875FCB /* Montserrat-Medium.ttf */; };
 		6E76A794015D4B77AB52FAE8 /* Montserrat-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0C8243484C044947A0FBFAAB /* Montserrat-MediumItalic.ttf */; };
-		10BA0B45602641BDA395CBE8 /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CF17A7777DDF4C62863692C5 /* Montserrat-Regular.ttf */; };
-		13C0FB62D9904440B2A4B074 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CDEE8278A99D41E28F06A873 /* Montserrat-SemiBold.ttf */; };
+		7C666A2E6E284FE49E66617A /* Montserrat-ExtraLightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = F855B4B8A4844C1A84CDD773 /* Montserrat-ExtraLightItalic.ttf */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
 		89FC17C770D34AC89D3D7376 /* Montserrat-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DBB536F5172D43FC96121646 /* Montserrat-SemiBoldItalic.ttf */; };
+		9A9028B08F6146F1BADE9C51 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3E36A0353EDF41C29E875FCB /* Montserrat-Medium.ttf */; };
+		9E1C9BDFBE3B4B43999142BB /* Montserrat-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4BAF957C690545D0A593AE44 /* Montserrat-BoldItalic.ttf */; };
+		AB8C2D42B97E4AB7BABC4C9A /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 793356A280D94179B7327D0A /* Montserrat-Light.ttf */; };
 		AE752191E41B415C815F9A18 /* Montserrat-Thin.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 22C7704F9A0E4A92BEF46FA6 /* Montserrat-Thin.ttf */; };
-		73F5E58F788042F6AF4D712C /* Montserrat-ThinItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4F329333E55949B3AA029850 /* Montserrat-ThinItalic.ttf */; };
+		B0F6A5913F1440BBBE727E98 /* Montserrat-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = DB15E0BFC7274FE6896E383A /* Montserrat-LightItalic.ttf */; };
+		BB9C857635CC40FB94BA89F1 /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 0D7FDDB19D7F44C9B69E82F1 /* Montserrat-Black.ttf */; };
+		CC0AC81874E242CB841FDCE3 /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D16F38931AB40C082E68A88 /* Montserrat-ExtraBold.ttf */; };
+		EC1E8D58DB1F40F99B110456 /* Montserrat-ExtraLight.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3A29C5AD4FB42329DD2A2C0 /* Montserrat-ExtraLight.ttf */; };
+		F81DFFC98AF98EF526362637 /* libPods-speak-speakTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = FC46D35911C915C5E341E4BA /* libPods-speak-speakTests.a */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -59,51 +44,41 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		00ACAC3C902548EF90B6AACD /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BlackItalic.ttf"; path = "../assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; };
 		00E356EE1AD99517003FC87E /* speakTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = speakTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* speakTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = speakTests.m; sourceTree = "<group>"; };
+		0C8243484C044947A0FBFAAB /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-MediumItalic.ttf"; path = "../assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; };
+		0D7FDDB19D7F44C9B69E82F1 /* Montserrat-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Black.ttf"; path = "../assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* speak.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = speak.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = speak/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = AppDelegate.m; path = speak/AppDelegate.m; sourceTree = "<group>"; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = speak/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = speak/Info.plist; sourceTree = "<group>"; };
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = speak/main.m; sourceTree = "<group>"; };
+		22C7704F9A0E4A92BEF46FA6 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Thin.ttf"; path = "../assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; };
+		3E36A0353EDF41C29E875FCB /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		46802C73F9B24FFCAFCBDF3F /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Italic.ttf"; path = "../assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; };
+		4BAF957C690545D0A593AE44 /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-BoldItalic.ttf"; path = "../assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; };
+		4F329333E55949B3AA029850 /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ThinItalic.ttf"; path = "../assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; };
+		5C55844BB117083103923AE1 /* Pods-speak.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-speak.release.xcconfig"; path = "Target Support Files/Pods-speak/Pods-speak.release.xcconfig"; sourceTree = "<group>"; };
+		6D16F38931AB40C082E68A88 /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBold.ttf"; path = "../assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; };
+		793356A280D94179B7327D0A /* Montserrat-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Light.ttf"; path = "../assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = speak/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A83E3407486102536D0CAF01 /* Pods-speak.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-speak.debug.xcconfig"; path = "Target Support Files/Pods-speak/Pods-speak.debug.xcconfig"; sourceTree = "<group>"; };
+		B15C63CC2252443AA41C2D1C /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		BDF843F716478A0B9B23E2A8 /* Pods-speak-speakTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-speak-speakTests.release.xcconfig"; path = "Target Support Files/Pods-speak-speakTests/Pods-speak-speakTests.release.xcconfig"; sourceTree = "<group>"; };
+		CDEE8278A99D41E28F06A873 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
+		CF17A7777DDF4C62863692C5 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
+		DB15E0BFC7274FE6896E383A /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-LightItalic.ttf"; path = "../assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; };
+		DBB536F5172D43FC96121646 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBoldItalic.ttf"; path = "../assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		DD0FCF73D7C541F5AAC83818 /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		E0E006E56B088ED6A1CF6400 /* libPods-speak.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-speak.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3A29C5AD4FB42329DD2A2C0 /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLight.ttf"; path = "../assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
-		E9A0FE43B28246BEA7D06A1C /* AntDesign.ttf */ = {isa = PBXFileReference; name = "AntDesign.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/AntDesign.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		094F6835F153451C916DF212 /* Entypo.ttf */ = {isa = PBXFileReference; name = "Entypo.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Entypo.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		CDE95713970642B38F45AA49 /* EvilIcons.ttf */ = {isa = PBXFileReference; name = "EvilIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/EvilIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		1C97EC85E320479A88BF92BB /* Feather.ttf */ = {isa = PBXFileReference; name = "Feather.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Feather.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		1E527470C38E42A2AD959188 /* FontAwesome.ttf */ = {isa = PBXFileReference; name = "FontAwesome.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		16F96A0BC9684C5BB84632A6 /* FontAwesome5_Brands.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Brands.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Brands.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		CAD68203DDCF4CD1A6DF702F /* FontAwesome5_Regular.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Regular.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		5F1BDD5288C6463D80B1BC93 /* FontAwesome5_Solid.ttf */ = {isa = PBXFileReference; name = "FontAwesome5_Solid.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/FontAwesome5_Solid.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		97921724272C41E3BEC693A8 /* Fontisto.ttf */ = {isa = PBXFileReference; name = "Fontisto.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Fontisto.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		07BBDB38EC5740C8A4AC8A35 /* Foundation.ttf */ = {isa = PBXFileReference; name = "Foundation.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Foundation.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		8E97EA2BBC9D4F4BBAFC49A6 /* Ionicons.ttf */ = {isa = PBXFileReference; name = "Ionicons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Ionicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		6976F45041084D54885F3C52 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; name = "MaterialCommunityIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		1BD7D357BE924E3D99397C61 /* MaterialIcons.ttf */ = {isa = PBXFileReference; name = "MaterialIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		762BC9FB12A34050AC9B5621 /* Octicons.ttf */ = {isa = PBXFileReference; name = "Octicons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Octicons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		391D23C3F1974B8FBCD311F6 /* SimpleLineIcons.ttf */ = {isa = PBXFileReference; name = "SimpleLineIcons.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/SimpleLineIcons.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		B437127FD68A4886AEA1F716 /* Zocial.ttf */ = {isa = PBXFileReference; name = "Zocial.ttf"; path = "../node_modules/react-native-vector-icons/Fonts/Zocial.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		0D7FDDB19D7F44C9B69E82F1 /* Montserrat-Black.ttf */ = {isa = PBXFileReference; name = "Montserrat-Black.ttf"; path = "../assets/fonts/Montserrat-Black.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		00ACAC3C902548EF90B6AACD /* Montserrat-BlackItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BlackItalic.ttf"; path = "../assets/fonts/Montserrat-BlackItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		B15C63CC2252443AA41C2D1C /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; name = "Montserrat-Bold.ttf"; path = "../assets/fonts/Montserrat-Bold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		4BAF957C690545D0A593AE44 /* Montserrat-BoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-BoldItalic.ttf"; path = "../assets/fonts/Montserrat-BoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		6D16F38931AB40C082E68A88 /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBold.ttf"; path = "../assets/fonts/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		DD0FCF73D7C541F5AAC83818 /* Montserrat-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraBoldItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		E3A29C5AD4FB42329DD2A2C0 /* Montserrat-ExtraLight.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLight.ttf"; path = "../assets/fonts/Montserrat-ExtraLight.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		F855B4B8A4844C1A84CDD773 /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ExtraLightItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		46802C73F9B24FFCAFCBDF3F /* Montserrat-Italic.ttf */ = {isa = PBXFileReference; name = "Montserrat-Italic.ttf"; path = "../assets/fonts/Montserrat-Italic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		793356A280D94179B7327D0A /* Montserrat-Light.ttf */ = {isa = PBXFileReference; name = "Montserrat-Light.ttf"; path = "../assets/fonts/Montserrat-Light.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		DB15E0BFC7274FE6896E383A /* Montserrat-LightItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-LightItalic.ttf"; path = "../assets/fonts/Montserrat-LightItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		3E36A0353EDF41C29E875FCB /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; name = "Montserrat-Medium.ttf"; path = "../assets/fonts/Montserrat-Medium.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		0C8243484C044947A0FBFAAB /* Montserrat-MediumItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-MediumItalic.ttf"; path = "../assets/fonts/Montserrat-MediumItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		CF17A7777DDF4C62863692C5 /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; name = "Montserrat-Regular.ttf"; path = "../assets/fonts/Montserrat-Regular.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		CDEE8278A99D41E28F06A873 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBold.ttf"; path = "../assets/fonts/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		DBB536F5172D43FC96121646 /* Montserrat-SemiBoldItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-SemiBoldItalic.ttf"; path = "../assets/fonts/Montserrat-SemiBoldItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		22C7704F9A0E4A92BEF46FA6 /* Montserrat-Thin.ttf */ = {isa = PBXFileReference; name = "Montserrat-Thin.ttf"; path = "../assets/fonts/Montserrat-Thin.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
-		4F329333E55949B3AA029850 /* Montserrat-ThinItalic.ttf */ = {isa = PBXFileReference; name = "Montserrat-ThinItalic.ttf"; path = "../assets/fonts/Montserrat-ThinItalic.ttf"; sourceTree = "<group>"; fileEncoding = undefined; lastKnownFileType = unknown; explicitFileType = undefined; includeInIndex = 0; };
+		F855B4B8A4844C1A84CDD773 /* Montserrat-ExtraLightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraLightItalic.ttf"; path = "../assets/fonts/Montserrat-ExtraLightItalic.ttf"; sourceTree = "<group>"; };
+		FC46D35911C915C5E341E4BA /* libPods-speak-speakTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-speak-speakTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		FEE74FDBA19ED29E893CBE14 /* Pods-speak-speakTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-speak-speakTests.debug.xcconfig"; path = "Target Support Files/Pods-speak-speakTests/Pods-speak-speakTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -111,6 +86,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				F81DFFC98AF98EF526362637 /* libPods-speak-speakTests.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -118,6 +94,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0B93E888E213E9F00CD4804D /* libPods-speak.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -141,6 +118,17 @@
 			name = "Supporting Files";
 			sourceTree = "<group>";
 		};
+		0EB84E2F25F5E49F9C4BA9EE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A83E3407486102536D0CAF01 /* Pods-speak.debug.xcconfig */,
+				5C55844BB117083103923AE1 /* Pods-speak.release.xcconfig */,
+				FEE74FDBA19ED29E893CBE14 /* Pods-speak-speakTests.debug.xcconfig */,
+				BDF843F716478A0B9B23E2A8 /* Pods-speak-speakTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		13B07FAE1A68108700A75B9A /* speak */ = {
 			isa = PBXGroup;
 			children = (
@@ -158,60 +146,15 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				E0E006E56B088ED6A1CF6400 /* libPods-speak.a */,
+				FC46D35911C915C5E341E4BA /* libPods-speak-speakTests.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
-			isa = PBXGroup;
-			children = (
-			);
-			name = Libraries;
-			sourceTree = "<group>";
-		};
-		83CBB9F61A601CBA00E9B192 = {
-			isa = PBXGroup;
-			children = (
-				13B07FAE1A68108700A75B9A /* speak */,
-				832341AE1AAA6A7D00B99B32 /* Libraries */,
-				00E356EF1AD99517003FC87E /* speakTests */,
-				83CBBA001A601CBA00E9B192 /* Products */,
-				2D16E6871FA4F8E400B85C8A /* Frameworks */,
-				619E0619B07C4D4EB6CE3E15 /* Resources */,
-			);
-			indentWidth = 2;
-			sourceTree = "<group>";
-			tabWidth = 2;
-			usesTabs = 0;
-		};
-		83CBBA001A601CBA00E9B192 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				13B07F961A680F5B00A75B9A /* speak.app */,
-				00E356EE1AD99517003FC87E /* speakTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
 		619E0619B07C4D4EB6CE3E15 /* Resources */ = {
-			isa = "PBXGroup";
+			isa = PBXGroup;
 			children = (
-				E9A0FE43B28246BEA7D06A1C /* AntDesign.ttf */,
-				094F6835F153451C916DF212 /* Entypo.ttf */,
-				CDE95713970642B38F45AA49 /* EvilIcons.ttf */,
-				1C97EC85E320479A88BF92BB /* Feather.ttf */,
-				1E527470C38E42A2AD959188 /* FontAwesome.ttf */,
-				16F96A0BC9684C5BB84632A6 /* FontAwesome5_Brands.ttf */,
-				CAD68203DDCF4CD1A6DF702F /* FontAwesome5_Regular.ttf */,
-				5F1BDD5288C6463D80B1BC93 /* FontAwesome5_Solid.ttf */,
-				97921724272C41E3BEC693A8 /* Fontisto.ttf */,
-				07BBDB38EC5740C8A4AC8A35 /* Foundation.ttf */,
-				8E97EA2BBC9D4F4BBAFC49A6 /* Ionicons.ttf */,
-				6976F45041084D54885F3C52 /* MaterialCommunityIcons.ttf */,
-				1BD7D357BE924E3D99397C61 /* MaterialIcons.ttf */,
-				762BC9FB12A34050AC9B5621 /* Octicons.ttf */,
-				391D23C3F1974B8FBCD311F6 /* SimpleLineIcons.ttf */,
-				B437127FD68A4886AEA1F716 /* Zocial.ttf */,
 				0D7FDDB19D7F44C9B69E82F1 /* Montserrat-Black.ttf */,
 				00ACAC3C902548EF90B6AACD /* Montserrat-BlackItalic.ttf */,
 				B15C63CC2252443AA41C2D1C /* Montserrat-Bold.ttf */,
@@ -233,7 +176,38 @@
 			);
 			name = Resources;
 			sourceTree = "<group>";
-			path = "";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* speak */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				00E356EF1AD99517003FC87E /* speakTests */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				619E0619B07C4D4EB6CE3E15 /* Resources */,
+				0EB84E2F25F5E49F9C4BA9EE /* Pods */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* speak.app */,
+				00E356EE1AD99517003FC87E /* speakTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
@@ -242,9 +216,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 00E357021AD99517003FC87E /* Build configuration list for PBXNativeTarget "speakTests" */;
 			buildPhases = (
+				63EA3166EAA650018193E190 /* [CP] Check Pods Manifest.lock */,
 				00E356EA1AD99517003FC87E /* Sources */,
 				00E356EB1AD99517003FC87E /* Frameworks */,
 				00E356EC1AD99517003FC87E /* Resources */,
+				5F3E1233A934555FE4FB18EE /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -260,11 +236,13 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "speak" */;
 			buildPhases = (
+				8AA8006B9FD0A40D6A74B712 /* [CP] Check Pods Manifest.lock */,
 				FD10A7F022414F080027D42C /* Start Packager */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				5BCC5A14167D5B048D89F465 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -325,22 +303,6 @@
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
-				A272DD2D174845BF8F2DE8EB /* AntDesign.ttf in Resources */,
-				B2E9D475F87A4612AAE39841 /* Entypo.ttf in Resources */,
-				1EBA4B8805A446929F81AFE0 /* EvilIcons.ttf in Resources */,
-				7C4122B1AA8A481D85602508 /* Feather.ttf in Resources */,
-				B12378E7FFF64B7BA7111A3F /* FontAwesome.ttf in Resources */,
-				6159385E06DE4A27BFEBB3D0 /* FontAwesome5_Brands.ttf in Resources */,
-				58EA8F52A5C14BA7AA9E3532 /* FontAwesome5_Regular.ttf in Resources */,
-				46B9D585CD6446AC8519FE9E /* FontAwesome5_Solid.ttf in Resources */,
-				D0664FFF428D42E19909CBC0 /* Fontisto.ttf in Resources */,
-				8752E07168BC4FB39185B8F8 /* Foundation.ttf in Resources */,
-				EE4F35B5ADB24F3D9B92719B /* Ionicons.ttf in Resources */,
-				F101450762C6417191C6B7A2 /* MaterialCommunityIcons.ttf in Resources */,
-				939DC7C0D9CA4D38BFF5E565 /* MaterialIcons.ttf in Resources */,
-				844CA323CF7948C18DC20EC2 /* Octicons.ttf in Resources */,
-				1B35F8B1D0FA4E11888DE550 /* SimpleLineIcons.ttf in Resources */,
-				9D69EE96B5F34CF8B953536D /* Zocial.ttf in Resources */,
 				BB9C857635CC40FB94BA89F1 /* Montserrat-Black.ttf in Resources */,
 				394CCE3987014F2B9DA1B14D /* Montserrat-BlackItalic.ttf in Resources */,
 				6BA3FA0E78B0420EB507B0C0 /* Montserrat-Bold.ttf in Resources */,
@@ -358,7 +320,6 @@
 				13C0FB62D9904440B2A4B074 /* Montserrat-SemiBold.ttf in Resources */,
 				89FC17C770D34AC89D3D7376 /* Montserrat-SemiBoldItalic.ttf in Resources */,
 				AE752191E41B415C815F9A18 /* Montserrat-Thin.ttf in Resources */,
-				73F5E58F788042F6AF4D712C /* Montserrat-ThinItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -378,6 +339,84 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nexport NODE_BINARY=node\n../node_modules/react-native/scripts/react-native-xcode.sh\n";
+		};
+		5BCC5A14167D5B048D89F465 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-speak/Pods-speak-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-speak/Pods-speak-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-speak/Pods-speak-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		5F3E1233A934555FE4FB18EE /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-speak-speakTests/Pods-speak-speakTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-speak-speakTests/Pods-speak-speakTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-speak-speakTests/Pods-speak-speakTests-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		63EA3166EAA650018193E190 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-speak-speakTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8AA8006B9FD0A40D6A74B712 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-speak-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
 		};
 		FD10A7F022414F080027D42C /* Start Packager */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -431,6 +470,7 @@
 /* Begin XCBuildConfiguration section */
 		00E356F61AD99517003FC87E /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FEE74FDBA19ED29E893CBE14 /* Pods-speak-speakTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -457,6 +497,7 @@
 		};
 		00E356F71AD99517003FC87E /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = BDF843F716478A0B9B23E2A8 /* Pods-speak-speakTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				COPY_PHASE_STRIP = NO;
@@ -480,12 +521,14 @@
 		};
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A83E3407486102536D0CAF01 /* Pods-speak.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = speak/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -505,11 +548,13 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5C55844BB117083103923AE1 /* Pods-speak.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = speak/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -559,6 +604,7 @@
 				COPY_PHASE_STRIP = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "arm64 ";
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -623,6 +669,7 @@
 				COPY_PHASE_STRIP = YES;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "arm64 ";
 				GCC_C_LANGUAGE_STANDARD = gnu99;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;

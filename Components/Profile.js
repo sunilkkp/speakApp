@@ -5,6 +5,7 @@ import { stylesMain } from '../Styles/Style';
 import AntDesign from 'react-native-vector-icons/AntDesign';
 import { Input, Overlay } from 'react-native-elements';
 
+AntDesign.loadFont();
 
 const Profile = ({ navigation }) => {
     const windowWidth = Dimensions.get('window').width;

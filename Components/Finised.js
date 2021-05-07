@@ -3,6 +3,8 @@ import { SafeAreaView, View, Text, Image, TouchableOpacity, ImageBackground, Dim
 import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 
+Icon.loadFont();
+
 const Finised = ({ navigation }) => {
     return (
         <SafeAreaView style={[stylesMain.container, { backgroundColor: "#464A85" }]} >

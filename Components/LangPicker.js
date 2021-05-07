@@ -5,6 +5,8 @@ import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 const OPTIONS = ['English', 'US'];
 
+Icon.loadFont();
+
 const windowWidth = Dimensions.get('window').width;
 const onPressItem = (option)=>{
 

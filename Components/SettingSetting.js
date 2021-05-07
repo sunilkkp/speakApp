@@ -6,6 +6,9 @@ import Icon from 'react-native-vector-icons/AntDesign';
 import ToggleSwitch from 'toggle-switch-react-native';
 import { Input, Overlay } from 'react-native-elements';
 
+
+Icon.loadFont();
+
 const OPTIONS = ['English','Portuguese','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','Lorem ipsum dolor','English','Portuguese','US','Hindi'];
 const OPTIONSTIME = ['none','60min','55min','50min','40min','35min','30min'];
 const SettingSetting = ({navigation}) => {

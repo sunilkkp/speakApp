@@ -6,6 +6,8 @@ import Animated from 'react-native-reanimated';
 import { Picker } from '@react-native-picker/picker';
 import BottomSheet from 'reanimated-bottom-sheet';
 
+Icon.loadFont();
+
 const renderHeader = () => (
     <View style={{ backgroundColor: "#DBEF1C", borderTopLeftRadius: 40, borderTopRightRadius: 40 }}>
         <View style={{ padding: 20, paddingBottom: 10 }}>

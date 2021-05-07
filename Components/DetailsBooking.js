@@ -10,6 +10,10 @@ import BottomSheet from 'reanimated-bottom-sheet';
 import AppIntroSlider from 'react-native-app-intro-slider';
 const testIDs = require('../testIDs');
 // 
+
+MatIcon.loadFont();
+Icon.loadFont();
+
 const slides = [
     {
       key: 1,

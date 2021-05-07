@@ -5,6 +5,13 @@ import Fontisto from 'react-native-vector-icons/Fontisto';
 import Foundation from 'react-native-vector-icons/Foundation';
 import Icon from 'react-native-vector-icons/AntDesign';
 import AntDesign from 'react-native-vector-icons/AntDesign';
+
+Icon.loadFont();
+AntDesign.loadFont();
+Foundation.loadFont();
+Fontisto.loadFont();
+
+
 const Contact = ({navigation}) => {
        const windowWidth = Dimensions.get('window').width;
        const windowHeight = Dimensions.get('window').height;

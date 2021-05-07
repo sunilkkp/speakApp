@@ -3,6 +3,8 @@ import { SafeAreaView, View, Text, ScrollView, Dimensions, ImageBackground, Touc
 import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 
+Icon.loadFont();
+
 const ProfileDetails = ({ navigation }) => {
     const windowWidth = Dimensions.get('window').width;
     return (

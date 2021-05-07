@@ -1,7 +1,9 @@
 import React, { useState } from 'react';
 import { SafeAreaView, View, Text, Image, TouchableOpacity, TextInput, ScrollView, Dimensions } from 'react-native';
 import { stylesMain } from '../Styles/Style';
-import FontAwesome5 from 'react-native-vector-icons/FontAwesome5';
+import FontAwesome5 from 'react-native-vector-icons/FontAwesome';
+
+FontAwesome5.loadFont();
 
 const Setting = ({navigation}) => {
        const windowWidth = Dimensions.get('window').width;

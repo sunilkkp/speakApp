@@ -5,6 +5,9 @@ import { stylesMain } from '../Styles/Style';
 import Icon from 'react-native-vector-icons/AntDesign';
 import MatIcon from 'react-native-vector-icons/MaterialIcons';
 
+Icon.loadFont();
+MatIcon.loadFont();
+
 const CreateAccount = ({ navigation }) => {
 
     const goNextButton = () => {
